@@ -1,0 +1,2660 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026.12.29-2",
+  "updatedAt": "2026-12-29",
+  "sources": [
+    {
+      "id": "molit",
+      "org": {
+        "ko": "국토교통부",
+        "en": "Ministry of Land, Infrastructure and Transport",
+        "zh": "国土交通部",
+        "ja": "国土交通部",
+        "es": "Ministerio de Territorio, Infraestructura y Transporte",
+        "fr": "Ministère du Territoire, des Infrastructures et des Transports"
+      },
+      "title": {
+        "ko": "항공보안 기내 반입 금지 물품 기준",
+        "en": "Aviation security: items banned from aircraft",
+        "zh": "航空安保禁止携带物品标准",
+        "ja": "航空保安 機内持込禁止物品基準",
+        "es": "Seguridad aérea: artículos prohibidos",
+        "fr": "Sûreté aérienne : articles interdits"
+      },
+      "url": "https://www.molit.go.kr"
+    },
+    {
+      "id": "mofa-0404",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs",
+        "zh": "外交部",
+        "ja": "外交部",
+        "es": "Ministerio de Asuntos Exteriores",
+        "fr": "Ministère des Affaires étrangères"
+      },
+      "title": {
+        "ko": "해외안전여행",
+        "en": "Overseas Safe Travel",
+        "zh": "海外安全旅行",
+        "ja": "海外安全旅行",
+        "es": "Viaje seguro al extranjero",
+        "fr": "Voyager en sécurité à l'étranger"
+      },
+      "url": "https://www.0404.go.kr"
+    },
+    {
+      "id": "kdca",
+      "org": {
+        "ko": "질병관리청",
+        "en": "Korea Disease Control and Prevention Agency",
+        "zh": "疾病管理厅",
+        "ja": "疾病管理庁",
+        "es": "Agencia de Control y Prevención de Enfermedades de Corea",
+        "fr": "Agence coréenne de contrôle et de prévention des maladies"
+      },
+      "title": {
+        "ko": "해외감염병NOW",
+        "en": "Overseas Infectious Disease NOW",
+        "zh": "海外传染病NOW",
+        "ja": "海外感染症NOW",
+        "es": "Enfermedades infecciosas en el extranjero NOW",
+        "fr": "Maladies infectieuses à l'étranger NOW"
+      },
+      "url": "https://www.kdca.go.kr"
+    },
+    {
+      "id": "icn",
+      "org": {
+        "ko": "인천국제공항공사",
+        "en": "Incheon International Airport Corporation",
+        "zh": "仁川国际机场公社",
+        "ja": "仁川国際空港公社",
+        "es": "Corporación del Aeropuerto Internacional de Incheon",
+        "fr": "Société de l'aéroport international d'Incheon"
+      },
+      "title": {
+        "ko": "인천공항 면세점, 인도장 안내",
+        "en": "Incheon Airport duty-free and pickup guide",
+        "zh": "仁川机场免税店及提货处指南",
+        "ja": "仁川空港 免税店・引渡場案内",
+        "es": "Guía de duty free y recogida del aeropuerto de Incheon",
+        "fr": "Guide duty free et retrait de l'aéroport d'Incheon"
+      },
+      "url": "https://www.airport.kr"
+    },
+    {
+      "id": "molit-2026-04-08",
+      "org": {
+        "ko": "국토교통부",
+        "en": "Ministry of Land, Infrastructure and Transport"
+      },
+      "title": {
+        "ko": "보조배터리 여객기 반입, 20일부터 1인당 2개까지만 허용 (2026.4.8 보도자료)",
+        "en": "Power banks limited to 2 per passenger from April 20 (press release, 2026-04-08)"
+      },
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148962298"
+    },
+    {
+      "id": "molit-2025-02-13",
+      "org": {
+        "ko": "국토교통부",
+        "en": "Ministry of Land, Infrastructure and Transport"
+      },
+      "title": {
+        "ko": "3월부터 보조배터리 기내 선반 보관 금지 (2025.2.13 보도자료)",
+        "en": "No power banks in overhead bins from March (press release, 2025-02-13)"
+      },
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148939574"
+    },
+    {
+      "id": "icn-restricted",
+      "org": {
+        "ko": "인천국제공항공사",
+        "en": "Incheon International Airport Corporation"
+      },
+      "title": {
+        "ko": "기내 반입 제한 물품 안내",
+        "en": "Restricted items guide"
+      },
+      "url": "https://www.airport.kr/ap_ko/906/subview.do"
+    },
+    {
+      "id": "icn-faq",
+      "org": {
+        "ko": "인천국제공항공사",
+        "en": "Incheon International Airport Corporation"
+      },
+      "title": {
+        "ko": "제한 물품 FAQ",
+        "en": "Restricted items FAQ"
+      },
+      "url": "https://www.airport.kr/ap_ko/907/subview.do"
+    },
+    {
+      "id": "avsec365",
+      "org": {
+        "ko": "한국교통안전공단",
+        "en": "Korea Transportation Safety Authority"
+      },
+      "title": {
+        "ko": "항공보안365 기내 반입 금지 물품",
+        "en": "Aviation Security 365: banned items"
+      },
+      "url": "https://www.avsec365.or.kr"
+    },
+    {
+      "id": "mofa-JP",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (일본)",
+        "en": "Overseas Safe Travel: Japan"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/183/detail"
+    },
+    {
+      "id": "mofa-CN",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (중국)",
+        "en": "Overseas Safe Travel: China"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/189/detail"
+    },
+    {
+      "id": "mofa-TW",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (대만)",
+        "en": "Overseas Safe Travel: Taiwan"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/372/detail"
+    },
+    {
+      "id": "mofa-HK",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (홍콩)",
+        "en": "Overseas Safe Travel: Hong Kong"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/377/detail"
+    },
+    {
+      "id": "mofa-VN",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (베트남)",
+        "en": "Overseas Safe Travel: Vietnam"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/86/detail"
+    },
+    {
+      "id": "mofa-TH",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (태국)",
+        "en": "Overseas Safe Travel: Thailand"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/260/detail"
+    },
+    {
+      "id": "mofa-PH",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (필리핀)",
+        "en": "Overseas Safe Travel: Philippines"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/252/detail"
+    },
+    {
+      "id": "mofa-SG",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (싱가포르)",
+        "en": "Overseas Safe Travel: Singapore"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/134/detail"
+    },
+    {
+      "id": "mofa-MY",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (말레이시아)",
+        "en": "Overseas Safe Travel: Malaysia"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/56/detail"
+    },
+    {
+      "id": "mofa-ID",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (인도네시아)",
+        "en": "Overseas Safe Travel: Indonesia"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/181/detail"
+    },
+    {
+      "id": "mofa-KH",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (캄보디아)",
+        "en": "Overseas Safe Travel: Cambodia"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/259/detail"
+    },
+    {
+      "id": "mofa-LA",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (라오스)",
+        "en": "Overseas Safe Travel: Laos"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/36/detail"
+    },
+    {
+      "id": "mofa-MN",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (몽골)",
+        "en": "Overseas Safe Travel: Mongolia"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/68/detail"
+    },
+    {
+      "id": "mofa-IN",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (인도)",
+        "en": "Overseas Safe Travel: India"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/285/detail"
+    },
+    {
+      "id": "mofa-AU",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (호주)",
+        "en": "Overseas Safe Travel: Australia"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/255/detail"
+    },
+    {
+      "id": "mofa-NZ",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (뉴질랜드)",
+        "en": "Overseas Safe Travel: New Zealand"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/25/detail"
+    },
+    {
+      "id": "mofa-FR",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (프랑스)",
+        "en": "Overseas Safe Travel: France"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/248/detail"
+    },
+    {
+      "id": "mofa-IT",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (이탈리아)",
+        "en": "Overseas Safe Travel: Italy"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/179/detail"
+    },
+    {
+      "id": "mofa-ES",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (스페인)",
+        "en": "Overseas Safe Travel: Spain"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/128/detail"
+    },
+    {
+      "id": "mofa-GB",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (영국)",
+        "en": "Overseas Safe Travel: United Kingdom"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/159/detail"
+    },
+    {
+      "id": "mofa-DE",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (독일)",
+        "en": "Overseas Safe Travel: Germany"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/34/detail"
+    },
+    {
+      "id": "mofa-CH",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (스위스)",
+        "en": "Overseas Safe Travel: Switzerland"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/127/detail"
+    },
+    {
+      "id": "mofa-US",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (미국)",
+        "en": "Overseas Safe Travel: United States"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/69/detail"
+    },
+    {
+      "id": "mofa-CA",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (캐나다)",
+        "en": "Overseas Safe Travel: Canada"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/204/detail"
+    },
+    {
+      "id": "mofa-MX",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (멕시코)",
+        "en": "Overseas Safe Travel: Mexico"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/58/detail"
+    },
+    {
+      "id": "mofa-BR",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (브라질)",
+        "en": "Overseas Safe Travel: Brazil"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/104/detail"
+    },
+    {
+      "id": "mofa-AE",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (아랍에미리트)",
+        "en": "Overseas Safe Travel: United Arab Emirates"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/135/detail"
+    },
+    {
+      "id": "mofa-TR",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (튀르키예)",
+        "en": "Overseas Safe Travel: Türkiye"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/228/detail"
+    },
+    {
+      "id": "mofa-EG",
+      "org": {
+        "ko": "외교부",
+        "en": "Ministry of Foreign Affairs"
+      },
+      "title": {
+        "ko": "해외안전여행 국가별 정보 (이집트)",
+        "en": "Overseas Safe Travel: Egypt"
+      },
+      "url": "https://www.0404.go.kr/ntnSafetyInfo/178/detail"
+    }
+  ],
+  "home": {
+    "id": "KR",
+    "name": {
+      "ko": "대한민국",
+      "en": "South Korea",
+      "zh": "韩国",
+      "ja": "韓国",
+      "es": "Corea del Sur",
+      "fr": "Corée du Sud"
+    },
+    "capital": {
+      "ko": "서울",
+      "en": "Seoul",
+      "zh": "首尔",
+      "ja": "ソウル",
+      "es": "Seúl",
+      "fr": "Séoul"
+    }
+  },
+  "countries": [
+    {
+      "id": "JP",
+      "region": "asia",
+      "name": {
+        "ko": "일본",
+        "en": "Japan",
+        "zh": "日本",
+        "ja": "日本",
+        "es": "Japón",
+        "fr": "Japon"
+      },
+      "capital": {
+        "ko": "도쿄",
+        "en": "Tokyo",
+        "zh": "东京",
+        "ja": "東京",
+        "es": "Tokio",
+        "fr": "Tokyo"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-JP"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "110",
+          "ambulance": "119",
+          "fire": "119"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "CN",
+      "region": "asia",
+      "name": {
+        "ko": "중국",
+        "en": "China",
+        "zh": "中国",
+        "ja": "中国",
+        "es": "China",
+        "fr": "Chine"
+      },
+      "capital": {
+        "ko": "베이징",
+        "en": "Beijing",
+        "zh": "北京",
+        "ja": "北京",
+        "es": "Pekín",
+        "fr": "Pékin"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-CN"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "110",
+          "ambulance": "120",
+          "fire": "119"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "TW",
+      "region": "asia",
+      "name": {
+        "ko": "대만",
+        "en": "Taiwan",
+        "zh": "台湾",
+        "ja": "台湾",
+        "es": "Taiwán",
+        "fr": "Taïwan"
+      },
+      "capital": {
+        "ko": "타이베이",
+        "en": "Taipei",
+        "zh": "台北",
+        "ja": "台北",
+        "es": "Taipéi",
+        "fr": "Taipei"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-TW"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "110",
+          "ambulance": "119",
+          "fire": "119"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "HK",
+      "region": "asia",
+      "name": {
+        "ko": "홍콩",
+        "en": "Hong Kong",
+        "zh": "香港",
+        "ja": "香港",
+        "es": "Hong Kong",
+        "fr": "Hong Kong"
+      },
+      "capital": null,
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-HK"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 220,
+        "frequency": 50,
+        "koreanPlug": null,
+        "note": {
+          "ko": "핀 세 개짜리 플러그 (각진 모양, 둥근 모양)",
+          "en": "Three-pin plugs (square or round)"
+        }
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-HK"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "e-cigarette",
+          "severity": "danger",
+          "title": {
+            "ko": "전자담배, 호신용품, 마약성 약품",
+            "en": "E-cigarettes, self-defense items, narcotic drugs"
+          },
+          "note": {
+            "ko": "대마 성분 포함 제품도 반입 금지",
+            "en": "Including cannabis products"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-HK"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "999"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "VN",
+      "region": "asia",
+      "name": {
+        "ko": "베트남",
+        "en": "Vietnam",
+        "zh": "越南",
+        "ja": "ベトナム",
+        "es": "Vietnam",
+        "fr": "Vietnam"
+      },
+      "capital": {
+        "ko": "하노이",
+        "en": "Hanoi",
+        "zh": "河内",
+        "ja": "ハノイ",
+        "es": "Hanói",
+        "fr": "Hanoï"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-VN"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 220,
+        "frequency": 50,
+        "koreanPlug": "mostly",
+        "note": {
+          "ko": "대개 한국 제품을 그대로 쓸 수 있는 콘센트가 많아요. 주파수가 달라(한국 60Hz) 민감한 제품은 주의",
+          "en": "Most sockets take Korean plugs. Frequency differs from Korea (60 Hz)"
+        }
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-VN"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "113",
+          "ambulance": "115",
+          "fire": "114"
+        },
+        "timeDiffHours": -2,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "TH",
+      "region": "asia",
+      "name": {
+        "ko": "태국",
+        "en": "Thailand",
+        "zh": "泰国",
+        "ja": "タイ",
+        "es": "Tailandia",
+        "fr": "Thaïlande"
+      },
+      "capital": {
+        "ko": "방콕",
+        "en": "Bangkok",
+        "zh": "曼谷",
+        "ja": "バンコク",
+        "es": "Bangkok",
+        "fr": "Bangkok"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-TH"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "e-cigarette",
+          "severity": "danger",
+          "title": {
+            "ko": "전자담배",
+            "en": "E-cigarettes"
+          },
+          "note": {
+            "ko": "액상형, 궐련형 모두 사용과 소지가 불법이에요",
+            "en": "Using or carrying any e-cigarette is illegal"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-TH"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "cannabis",
+          "severity": "danger",
+          "title": {
+            "ko": "대마 제품",
+            "en": "Cannabis products"
+          },
+          "note": {
+            "ko": "현지에서 팔아도 사지 마세요. 한국 법으로 처벌받아요",
+            "en": "Do not buy. Koreans are punished under Korean law"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-TH"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "191",
+          "ambulance": "1669",
+          "fire": "199",
+          "tourist": "1155"
+        },
+        "timeDiffHours": -2,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "PH",
+      "region": "asia",
+      "name": {
+        "ko": "필리핀",
+        "en": "Philippines",
+        "zh": "菲律宾",
+        "ja": "フィリピン",
+        "es": "Filipinas",
+        "fr": "Philippines"
+      },
+      "capital": {
+        "ko": "마닐라",
+        "en": "Manila",
+        "zh": "马尼拉",
+        "ja": "マニラ",
+        "es": "Manila",
+        "fr": "Manille"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-PH"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "911"
+        },
+        "timeDiffHours": -1,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "SG",
+      "region": "asia",
+      "name": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "zh": "新加坡",
+        "ja": "シンガポール",
+        "es": "Singapur",
+        "fr": "Singapour"
+      },
+      "capital": {
+        "ko": "싱가포르",
+        "en": "Singapore",
+        "zh": "新加坡",
+        "ja": "シンガポール",
+        "es": "Singapur",
+        "fr": "Singapour"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-SG"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "e-cigarette",
+          "severity": "danger",
+          "title": {
+            "ko": "전자담배",
+            "en": "E-cigarettes"
+          },
+          "note": {
+            "ko": "구매와 소지 금지. 적발되면 압수와 벌금 (최대 2,000 싱가포르 달러)",
+            "en": "Buying or carrying is banned. Confiscation and fines up to SGD 2,000"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-SG"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "999",
+          "ambulance": "995",
+          "fire": "995"
+        },
+        "timeDiffHours": -1,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "MY",
+      "region": "asia",
+      "name": {
+        "ko": "말레이시아",
+        "en": "Malaysia",
+        "zh": "马来西亚",
+        "ja": "マレーシア",
+        "es": "Malasia",
+        "fr": "Malaisie"
+      },
+      "capital": {
+        "ko": "쿠알라룸푸르",
+        "en": "Kuala Lumpur",
+        "zh": "吉隆坡",
+        "ja": "クアラルンプール",
+        "es": "Kuala Lumpur",
+        "fr": "Kuala Lumpur"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-MY"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "999"
+        },
+        "timeDiffHours": -1,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "ID",
+      "region": "asia",
+      "name": {
+        "ko": "인도네시아",
+        "en": "Indonesia",
+        "zh": "印度尼西亚",
+        "ja": "インドネシア",
+        "es": "Indonesia",
+        "fr": "Indonésie"
+      },
+      "capital": {
+        "ko": "자카르타",
+        "en": "Jakarta",
+        "zh": "雅加达",
+        "ja": "ジャカルタ",
+        "es": "Yakarta",
+        "fr": "Jakarta"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-ID"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 220,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-ID"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "110",
+          "ambulance": "118"
+        },
+        "timeDiffHours": -2,
+        "timeNote": {
+          "ko": "자카르타 기준. 발리 -1시간, 파푸아 시차 없음",
+          "en": "Jakarta. Bali -1 h, Papua same as Korea"
+        }
+      }
+    },
+    {
+      "id": "KH",
+      "region": "asia",
+      "name": {
+        "ko": "캄보디아",
+        "en": "Cambodia",
+        "zh": "柬埔寨",
+        "ja": "カンボジア",
+        "es": "Camboya",
+        "fr": "Cambodge"
+      },
+      "capital": {
+        "ko": "프놈펜",
+        "en": "Phnom Penh",
+        "zh": "金边",
+        "ja": "プノンペン",
+        "es": "Nom Pen",
+        "fr": "Phnom Penh"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-KH"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "117",
+          "fire": "118"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "LA",
+      "region": "asia",
+      "name": {
+        "ko": "라오스",
+        "en": "Laos",
+        "zh": "老挝",
+        "ja": "ラオス",
+        "es": "Laos",
+        "fr": "Laos"
+      },
+      "capital": {
+        "ko": "비엔티안",
+        "en": "Vientiane",
+        "zh": "万象",
+        "ja": "ビエンチャン",
+        "es": "Vientián",
+        "fr": "Vientiane"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-LA"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "1191"
+        },
+        "timeDiffHours": -2,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "MN",
+      "region": "asia",
+      "name": {
+        "ko": "몽골",
+        "en": "Mongolia",
+        "zh": "蒙古",
+        "ja": "モンゴル",
+        "es": "Mongolia",
+        "fr": "Mongolie"
+      },
+      "capital": {
+        "ko": "울란바토르",
+        "en": "Ulaanbaatar",
+        "zh": "乌兰巴托",
+        "ja": "ウランバートル",
+        "es": "Ulán Bator",
+        "fr": "Oulan-Bator"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-MN"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "102",
+          "ambulance": "103",
+          "fire": "101"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "IN",
+      "region": "asia",
+      "name": {
+        "ko": "인도",
+        "en": "India",
+        "zh": "印度",
+        "ja": "インド",
+        "es": "India",
+        "fr": "Inde"
+      },
+      "capital": {
+        "ko": "뉴델리",
+        "en": "New Delhi",
+        "zh": "新德里",
+        "ja": "ニューデリー",
+        "es": "Nueva Delhi",
+        "fr": "New Delhi"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-IN"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "e-cigarette",
+          "severity": "danger",
+          "title": {
+            "ko": "전자담배, 드론",
+            "en": "E-cigarettes, drones"
+          },
+          "note": {
+            "ko": "전자담배는 처벌받을 수 있고, 드론은 허가 없이 반입할 수 없어요",
+            "en": "E-cigarettes can be punished. Drones need a permit"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-IN"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "100",
+          "fire": "101",
+          "ambulance": "102"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "GU",
+      "region": "oceania",
+      "name": {
+        "ko": "괌",
+        "en": "Guam",
+        "zh": "关岛",
+        "ja": "グアム",
+        "es": "Guam",
+        "fr": "Guam"
+      },
+      "capital": {
+        "ko": "하갓냐",
+        "en": "Hagåtña",
+        "zh": "阿加尼亚",
+        "ja": "ハガニア",
+        "es": "Agaña",
+        "fr": "Hagåtña"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "flightHoursFromICN": null,
+        "emergency": {},
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "AU",
+      "region": "oceania",
+      "name": {
+        "ko": "호주",
+        "en": "Australia",
+        "zh": "澳大利亚",
+        "ja": "オーストラリア",
+        "es": "Australia",
+        "fr": "Australie"
+      },
+      "capital": {
+        "ko": "캔버라",
+        "en": "Canberra",
+        "zh": "堪培拉",
+        "ja": "キャンベラ",
+        "es": "Canberra",
+        "fr": "Canberra"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-AU"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 240,
+        "frequency": 50,
+        "koreanPlug": null,
+        "note": {
+          "ko": "플러그 모양이 독특해요 (삼각형 모양)",
+          "en": "Distinctive plug shape (angled pins)"
+        }
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-AU"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "000"
+        },
+        "timeDiffHours": 1,
+        "timeNote": {
+          "ko": "캔버라, 시드니 기준. 서머타임(10월 마지막 일요일부터 3월 마지막 일요일) 때 +2시간",
+          "en": "Canberra and Sydney. +2 h during daylight saving (late Oct to late Mar)"
+        }
+      }
+    },
+    {
+      "id": "NZ",
+      "region": "oceania",
+      "name": {
+        "ko": "뉴질랜드",
+        "en": "New Zealand",
+        "zh": "新西兰",
+        "ja": "ニュージーランド",
+        "es": "Nueva Zelanda",
+        "fr": "Nouvelle-Zélande"
+      },
+      "capital": {
+        "ko": "웰링턴",
+        "en": "Wellington",
+        "zh": "惠灵顿",
+        "ja": "ウェリントン",
+        "es": "Wellington",
+        "fr": "Wellington"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-NZ"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "111"
+        },
+        "timeDiffHours": 3,
+        "timeNote": {
+          "ko": "서머타임 때 +4시간",
+          "en": "+4 h during daylight saving"
+        }
+      }
+    },
+    {
+      "id": "FR",
+      "region": "europe",
+      "name": {
+        "ko": "프랑스",
+        "en": "France",
+        "zh": "法国",
+        "ja": "フランス",
+        "es": "Francia",
+        "fr": "France"
+      },
+      "capital": {
+        "ko": "파리",
+        "en": "Paris",
+        "zh": "巴黎",
+        "ja": "パリ",
+        "es": "París",
+        "fr": "Paris"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-FR"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 220,
+        "frequency": 50,
+        "koreanPlug": null,
+        "note": {
+          "ko": "220~240V",
+          "en": "220 to 240 V"
+        }
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-FR"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "17",
+          "ambulance": "15",
+          "fire": "18"
+        },
+        "timeDiffHours": -8,
+        "timeNote": {
+          "ko": "서머타임(3월 마지막 일요일부터 10월 마지막 토요일) 때 -7시간",
+          "en": "-7 h during daylight saving (late Mar to late Oct)"
+        }
+      }
+    },
+    {
+      "id": "IT",
+      "region": "europe",
+      "name": {
+        "ko": "이탈리아",
+        "en": "Italy",
+        "zh": "意大利",
+        "ja": "イタリア",
+        "es": "Italia",
+        "fr": "Italie"
+      },
+      "capital": {
+        "ko": "로마",
+        "en": "Rome",
+        "zh": "罗马",
+        "ja": "ローマ",
+        "es": "Roma",
+        "fr": "Rome"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-IT"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "113",
+          "ambulance": "118"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "ES",
+      "region": "europe",
+      "name": {
+        "ko": "스페인",
+        "en": "Spain",
+        "zh": "西班牙",
+        "ja": "スペイン",
+        "es": "España",
+        "fr": "Espagne"
+      },
+      "capital": {
+        "ko": "마드리드",
+        "en": "Madrid",
+        "zh": "马德里",
+        "ja": "マドリード",
+        "es": "Madrid",
+        "fr": "Madrid"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-ES"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": null,
+        "note": {
+          "ko": "220~240V 사용 가능",
+          "en": "220 to 240 V devices work"
+        }
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-ES"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "food",
+          "severity": "caution",
+          "title": {
+            "ko": "육류, 우유",
+            "en": "Meat, milk"
+          },
+          "note": {
+            "ko": "육류와 부산물, 우유 반입 금지. 무기류도 금지",
+            "en": "Meat, meat products and milk are banned. Weapons too"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-ES"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "112"
+        },
+        "timeDiffHours": -8,
+        "timeNote": {
+          "ko": "서머타임(3월 말부터 10월) 때 -7시간",
+          "en": "-7 h during daylight saving (late Mar to Oct)"
+        }
+      }
+    },
+    {
+      "id": "GB",
+      "region": "europe",
+      "name": {
+        "ko": "영국",
+        "en": "United Kingdom",
+        "zh": "英国",
+        "ja": "イギリス",
+        "es": "Reino Unido",
+        "fr": "Royaume-Uni"
+      },
+      "capital": {
+        "ko": "런던",
+        "en": "London",
+        "zh": "伦敦",
+        "ja": "ロンドン",
+        "es": "Londres",
+        "fr": "Londres"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-GB"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 240,
+        "frequency": 50,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-GB"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "999"
+        },
+        "timeDiffHours": -9,
+        "timeNote": {
+          "ko": "서머타임 때 -8시간",
+          "en": "-8 h during daylight saving"
+        }
+      }
+    },
+    {
+      "id": "DE",
+      "region": "europe",
+      "name": {
+        "ko": "독일",
+        "en": "Germany",
+        "zh": "德国",
+        "ja": "ドイツ",
+        "es": "Alemania",
+        "fr": "Allemagne"
+      },
+      "capital": {
+        "ko": "베를린",
+        "en": "Berlin",
+        "zh": "柏林",
+        "ja": "ベルリン",
+        "es": "Berlín",
+        "fr": "Berlin"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-DE"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "110",
+          "ambulance": "112",
+          "fire": "112"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "CH",
+      "region": "europe",
+      "name": {
+        "ko": "스위스",
+        "en": "Switzerland",
+        "zh": "瑞士",
+        "ja": "スイス",
+        "es": "Suiza",
+        "fr": "Suisse"
+      },
+      "capital": {
+        "ko": "베른",
+        "en": "Bern",
+        "zh": "伯尔尼",
+        "ja": "ベルン",
+        "es": "Berna",
+        "fr": "Berne"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-CH"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "117",
+          "fire": "118",
+          "ambulance": "144"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "US",
+      "region": "north-america",
+      "name": {
+        "ko": "미국",
+        "en": "United States",
+        "zh": "美国",
+        "ja": "アメリカ",
+        "es": "Estados Unidos",
+        "fr": "États-Unis"
+      },
+      "capital": {
+        "ko": "워싱턴 D.C.",
+        "en": "Washington, D.C.",
+        "zh": "华盛顿",
+        "ja": "ワシントンD.C.",
+        "es": "Washington D. C.",
+        "fr": "Washington"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-US"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 110,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-US"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "911"
+        },
+        "timeDiffHours": -14,
+        "timeNote": {
+          "ko": "워싱턴 D.C. 기준. 서머타임 때 -13시간. 지역마다 다름",
+          "en": "Washington, D.C. -13 h during daylight saving. Varies by region"
+        }
+      }
+    },
+    {
+      "id": "CA",
+      "region": "north-america",
+      "name": {
+        "ko": "캐나다",
+        "en": "Canada",
+        "zh": "加拿大",
+        "ja": "カナダ",
+        "es": "Canadá",
+        "fr": "Canada"
+      },
+      "capital": {
+        "ko": "오타와",
+        "en": "Ottawa",
+        "zh": "渥太华",
+        "ja": "オタワ",
+        "es": "Ottawa",
+        "fr": "Ottawa"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-CA"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "911"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "MX",
+      "region": "north-america",
+      "name": {
+        "ko": "멕시코",
+        "en": "Mexico",
+        "zh": "墨西哥",
+        "ja": "メキシコ",
+        "es": "México",
+        "fr": "Mexique"
+      },
+      "capital": {
+        "ko": "멕시코시티",
+        "en": "Mexico City",
+        "zh": "墨西哥城",
+        "ja": "メキシコシティ",
+        "es": "Ciudad de México",
+        "fr": "Mexico"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-MX"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "e-cigarette",
+          "severity": "danger",
+          "title": {
+            "ko": "전자담배",
+            "en": "E-cigarettes"
+          },
+          "note": {
+            "ko": "2025년 1월부터 모든 전자담배와 기기 반입 금지. 벌금이 나올 수 있어요",
+            "en": "All e-cigarettes and devices banned since January 2025. Fines possible"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-MX"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "911"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "BR",
+      "region": "south-america",
+      "name": {
+        "ko": "브라질",
+        "en": "Brazil",
+        "zh": "巴西",
+        "ja": "ブラジル",
+        "es": "Brasil",
+        "fr": "Brésil"
+      },
+      "capital": {
+        "ko": "브라질리아",
+        "en": "Brasília",
+        "zh": "巴西利亚",
+        "ja": "ブラジリア",
+        "es": "Brasilia",
+        "fr": "Brasilia"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-BR"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "190",
+          "ambulance": "192"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "AE",
+      "region": "middle-east",
+      "name": {
+        "ko": "아랍에미리트",
+        "en": "United Arab Emirates",
+        "zh": "阿联酋",
+        "ja": "アラブ首長国連邦",
+        "es": "Emiratos Árabes Unidos",
+        "fr": "Émirats arabes unis"
+      },
+      "capital": {
+        "ko": "아부다비",
+        "en": "Abu Dhabi",
+        "zh": "阿布扎比",
+        "ja": "アブダビ",
+        "es": "Abu Dabi",
+        "fr": "Abou Dabi"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-AE"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "999",
+          "ambulance": "998"
+        },
+        "timeDiffHours": null,
+        "timeNote": null
+      }
+    },
+    {
+      "id": "TR",
+      "region": "middle-east",
+      "name": {
+        "ko": "튀르키예",
+        "en": "Türkiye",
+        "zh": "土耳其",
+        "ja": "トルコ",
+        "es": "Turquía",
+        "fr": "Turquie"
+      },
+      "capital": {
+        "ko": "앙카라",
+        "en": "Ankara",
+        "zh": "安卡拉",
+        "ja": "アンカラ",
+        "es": "Ankara",
+        "fr": "Ankara"
+      },
+      "power": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-TR"
+        ],
+        "checkedAt": "2026-12-29",
+        "plugTypes": [],
+        "voltage": 220,
+        "frequency": 50,
+        "koreanPlug": null,
+        "note": {
+          "ko": "전압 변동이 심한 편이라 정밀 전자제품은 주의",
+          "en": "Voltage fluctuates, take care with sensitive electronics"
+        }
+      },
+      "banned": [],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-TR"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "all": "112"
+        },
+        "timeDiffHours": -6,
+        "timeNote": {
+          "ko": "서머타임 없음",
+          "en": "No daylight saving"
+        }
+      }
+    },
+    {
+      "id": "EG",
+      "region": "africa",
+      "name": {
+        "ko": "이집트",
+        "en": "Egypt",
+        "zh": "埃及",
+        "ja": "エジプト",
+        "es": "Egipto",
+        "fr": "Égypte"
+      },
+      "capital": {
+        "ko": "카이로",
+        "en": "Cairo",
+        "zh": "开罗",
+        "ja": "カイロ",
+        "es": "El Cairo",
+        "fr": "Le Caire"
+      },
+      "power": {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "plugTypes": [],
+        "voltage": null,
+        "frequency": null,
+        "koreanPlug": null,
+        "note": null
+      },
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-EG"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "devices",
+          "severity": "caution",
+          "title": {
+            "ko": "드론, 무전기, 고성능 카메라",
+            "en": "Drones, radios, high-end cameras"
+          },
+          "note": {
+            "ko": "고성능 쌍안경, AI 안경도 반입 금지",
+            "en": "High-powered binoculars and AI glasses are also banned"
+          }
+        }
+      ],
+      "health": [],
+      "basics": {
+        "status": "verified",
+        "sourceIds": [
+          "mofa-EG"
+        ],
+        "checkedAt": "2026-12-29",
+        "flightHoursFromICN": null,
+        "emergency": {
+          "police": "122",
+          "ambulance": "123",
+          "tourist": "126"
+        },
+        "timeDiffHours": -7,
+        "timeNote": {
+          "ko": "서머타임 기간에는 -6시간",
+          "en": "-6 h during daylight saving"
+        }
+      }
+    }
+  ],
+  "carryOn": {
+    "items": [
+      {
+        "status": "verified",
+        "sourceIds": [
+          "icn-restricted",
+          "avsec365"
+        ],
+        "checkedAt": "2026-12-29",
+        "id": "liquid",
+        "icon": "liquid",
+        "title": {
+          "ko": "액체, 화장품",
+          "en": "Liquids and cosmetics",
+          "zh": "液体和化妆品",
+          "ja": "液体、化粧品",
+          "es": "Líquidos y cosméticos",
+          "fr": "Liquides et cosmétiques"
+        },
+        "note": {
+          "ko": "용기당 100ml 이하, 1인 1L 투명 지퍼백 1개 (국제선). 면세품은 전용 봉투를 뜯지 않으면 가능",
+          "en": "Max 100 ml per container, one 1 L clear zip bag per person (international). Sealed duty-free bags allowed"
+        },
+        "keywords": {
+          "ko": "물, 화장품, 치약, 젤",
+          "en": "water, lotion, toothpaste, gel",
+          "zh": "水、乳液、牙膏、凝胶",
+          "ja": "水、ローション、歯磨き粉、ジェル",
+          "es": "agua, crema, pasta de dientes, gel",
+          "fr": "eau, crème, dentifrice, gel"
+        },
+        "cabin": "conditional",
+        "checked": "allowed"
+      },
+      {
+        "status": "verified",
+        "sourceIds": [
+          "molit-2026-04-08",
+          "icn-restricted"
+        ],
+        "checkedAt": "2026-12-29",
+        "id": "power-bank",
+        "icon": "battery",
+        "title": {
+          "ko": "보조배터리",
+          "en": "Power bank",
+          "zh": "充电宝",
+          "ja": "モバイルバッテリー",
+          "es": "Batería externa",
+          "fr": "Batterie externe"
+        },
+        "note": {
+          "ko": "1인 2개, 160Wh 이하. 기내 충전과 사용 금지",
+          "en": "2 per person, up to 160 Wh. No charging or use on board"
+        },
+        "keywords": {
+          "ko": "배터리, 충전기",
+          "en": "battery, charger",
+          "zh": "电池、充电器",
+          "ja": "バッテリー、充電器",
+          "es": "batería, cargador",
+          "fr": "batterie, chargeur"
+        },
+        "cabin": "conditional",
+        "checked": "forbidden"
+      },
+      {
+        "status": "draft",
+        "sourceIds": [],
+        "checkedAt": null,
+        "id": "lighter",
+        "icon": "lighter",
+        "title": {
+          "ko": "라이터",
+          "en": "Lighter",
+          "zh": "打火机",
+          "ja": "ライター",
+          "es": "Encendedor",
+          "fr": "Briquet"
+        },
+        "note": {
+          "ko": ""
+        },
+        "keywords": {
+          "ko": "성냥",
+          "en": "matches",
+          "zh": "火柴",
+          "ja": "マッチ",
+          "es": "cerillas",
+          "fr": "allumettes"
+        },
+        "cabin": null,
+        "checked": null
+      },
+      {
+        "status": "verified",
+        "sourceIds": [
+          "icn-faq",
+          "molit-2025-02-13"
+        ],
+        "checkedAt": "2026-12-29",
+        "id": "e-cigarette",
+        "icon": "vape",
+        "title": {
+          "ko": "전자담배",
+          "en": "E-cigarette",
+          "zh": "电子烟",
+          "ja": "電子タバコ",
+          "es": "Cigarrillo electrónico",
+          "fr": "Cigarette électronique"
+        },
+        "note": {
+          "ko": "위탁 불가, 기내 선반 보관 금지",
+          "en": "Not in checked bags, not in overhead bins"
+        },
+        "keywords": {
+          "ko": "베이프, 액상",
+          "en": "vape, e-liquid",
+          "zh": "烟油",
+          "ja": "ベイプ、リキッド",
+          "es": "vapeador, líquido",
+          "fr": "vapoteuse, e-liquide"
+        },
+        "cabin": "allowed",
+        "checked": "forbidden"
+      },
+      {
+        "status": "verified",
+        "sourceIds": [
+          "icn-restricted"
+        ],
+        "checkedAt": "2026-12-29",
+        "id": "knife",
+        "icon": "knife",
+        "title": {
+          "ko": "칼, 과도",
+          "en": "Knives",
+          "zh": "刀具",
+          "ja": "ナイフ、包丁",
+          "es": "Cuchillos",
+          "fr": "Couteaux"
+        },
+        "note": {
+          "ko": "칼, 과도, 커터. 둥근 날 버터칼과 안전면도기는 기내 가능",
+          "en": "Knives and cutters. Round-tip butter knives and safety razors OK in cabin"
+        },
+        "keywords": {
+          "ko": "과도, 커터, 나이프",
+          "en": "knife, cutter",
+          "zh": "刀、美工刀",
+          "ja": "ナイフ、カッター",
+          "es": "cuchillo, cúter",
+          "fr": "couteau, cutter"
+        },
+        "cabin": "forbidden",
+        "checked": "allowed"
+      },
+      {
+        "status": "verified",
+        "sourceIds": [
+          "avsec365"
+        ],
+        "checkedAt": "2026-12-29",
+        "id": "scissors",
+        "icon": "scissors",
+        "title": {
+          "ko": "가위",
+          "en": "Scissors",
+          "zh": "剪刀",
+          "ja": "はさみ",
+          "es": "Tijeras",
+          "fr": "Ciseaux"
+        },
+        "note": {
+          "ko": "날 길이 6cm 이하만 기내 가능",
+          "en": "Cabin only if blades are 6 cm or shorter"
+        },
+        "keywords": {
+          "ko": "가위",
+          "en": "scissors",
+          "zh": "剪刀",
+          "ja": "はさみ",
+          "es": "tijeras",
+          "fr": "ciseaux"
+        },
+        "cabin": "conditional",
+        "checked": "allowed"
+      },
+      {
+        "status": "verified",
+        "sourceIds": [
+          "icn-restricted",
+          "avsec365"
+        ],
+        "checkedAt": "2026-12-29",
+        "id": "butane",
+        "icon": "gas",
+        "title": {
+          "ko": "부탄가스",
+          "en": "Butane gas",
+          "zh": "丁烷气罐",
+          "ja": "ガスボンベ",
+          "es": "Gas butano",
+          "fr": "Gaz butane"
+        },
+        "note": {
+          "ko": "인화성 가스",
+          "en": "Flammable gas"
+        },
+        "keywords": {
+          "ko": "가스, 버너",
+          "en": "gas, burner",
+          "zh": "燃气、炉具",
+          "ja": "ガス、バーナー",
+          "es": "gas, hornillo",
+          "fr": "gaz, réchaud"
+        },
+        "cabin": "forbidden",
+        "checked": "forbidden"
+      }
+    ],
+    "powerBank": {
+      "status": "verified",
+      "sourceIds": [
+        "molit-2026-04-08",
+        "icn-restricted",
+        "molit-2025-02-13"
+      ],
+      "checkedAt": "2026-12-29",
+      "nominalVoltage": 3.7,
+      "checked": "forbidden",
+      "maxPerPerson": 2,
+      "tiers": [
+        {
+          "maxWh": 100,
+          "cabin": "allowed",
+          "maxCount": null,
+          "note": {
+            "ko": "기내 가능",
+            "en": "Allowed in cabin"
+          }
+        },
+        {
+          "maxWh": 160,
+          "cabin": "conditional",
+          "maxCount": null,
+          "note": {
+            "ko": "항공사 승인 필요",
+            "en": "Airline approval needed"
+          }
+        },
+        {
+          "maxWh": null,
+          "cabin": "forbidden",
+          "maxCount": null,
+          "note": {
+            "ko": "반입 불가",
+            "en": "Not allowed"
+          }
+        }
+      ],
+      "rules": [
+        {
+          "ko": "용량과 상관없이 1인 2개까지 (2026년 4월 20일부터)",
+          "en": "Max 2 per person regardless of capacity (from April 20, 2026)"
+        },
+        {
+          "ko": "위탁 수하물로 보낼 수 없어요",
+          "en": "Never in checked baggage"
+        },
+        {
+          "ko": "기내에서 충전하거나 다른 기기를 충전하는 데 쓸 수 없어요",
+          "en": "No charging it or charging other devices with it on board"
+        },
+        {
+          "ko": "기내 선반에 두지 말고 몸에 지니거나 좌석 주머니에",
+          "en": "Keep it on you or in the seat pocket, not in the overhead bin"
+        },
+        {
+          "ko": "단자는 절연테이프로 막거나 비닐봉투에 넣기",
+          "en": "Cover terminals with tape or put it in a plastic bag"
+        }
+      ]
+    }
+  },
+  "checklist": [
+    {
+      "id": "passport",
+      "phase": "before",
+      "title": {
+        "ko": "여권 유효기간 확인",
+        "en": "Check passport validity",
+        "zh": "确认护照有效期",
+        "ja": "パスポートの有効期限を確認",
+        "es": "Revisa la validez del pasaporte",
+        "fr": "Vérifier la validité du passeport"
+      },
+      "note": {
+        "ko": "나라마다 요구 기간이 달라요",
+        "en": "Required validity differs by country",
+        "zh": "各国要求的有效期不同",
+        "ja": "必要な残存期間は国によって違います",
+        "es": "El plazo exigido varía según el país",
+        "fr": "La durée exigée varie selon le pays"
+      }
+    },
+    {
+      "id": "ticket",
+      "phase": "before",
+      "title": {
+        "ko": "항공권(e-티켓) 저장",
+        "en": "Save your e-ticket",
+        "zh": "保存电子机票",
+        "ja": "eチケットを保存",
+        "es": "Guarda tu billete electrónico",
+        "fr": "Enregistrer le billet électronique"
+      },
+      "note": {
+        "ko": "오프라인으로도 볼 수 있게",
+        "en": "So you can see it offline",
+        "zh": "离线也能查看",
+        "ja": "オフラインでも見られるように",
+        "es": "Para verlo sin conexión",
+        "fr": "Pour le voir hors ligne"
+      }
+    },
+    {
+      "id": "insurance",
+      "phase": "before",
+      "title": {
+        "ko": "여행자보험 가입",
+        "en": "Get travel insurance",
+        "zh": "购买旅行保险",
+        "ja": "海外旅行保険に加入",
+        "es": "Contrata un seguro de viaje",
+        "fr": "Souscrire une assurance voyage"
+      },
+      "note": {
+        "ko": "출발 전날까지",
+        "en": "By the day before you leave",
+        "zh": "出发前一天之前",
+        "ja": "出発前日までに",
+        "es": "Hasta el día antes de salir",
+        "fr": "Au plus tard la veille du départ"
+      }
+    },
+    {
+      "id": "money",
+      "phase": "before",
+      "title": {
+        "ko": "환전, 해외결제 카드",
+        "en": "Cash and an overseas card",
+        "zh": "换汇和境外支付卡",
+        "ja": "両替と海外対応カード",
+        "es": "Cambio de moneda y tarjeta internacional",
+        "fr": "Devises et carte internationale"
+      },
+      "note": {
+        "ko": "현금과 카드 함께",
+        "en": "Bring both cash and a card",
+        "zh": "现金和银行卡都带上",
+        "ja": "現金とカードの両方を",
+        "es": "Lleva efectivo y tarjeta",
+        "fr": "Prendre espèces et carte"
+      }
+    },
+    {
+      "id": "esim",
+      "phase": "before",
+      "title": {
+        "ko": "eSIM 또는 로밍 신청",
+        "en": "Set up eSIM or roaming",
+        "zh": "办理eSIM或漫游",
+        "ja": "eSIMまたはローミングを申し込む",
+        "es": "Activa eSIM o roaming",
+        "fr": "Activer eSIM ou itinérance"
+      },
+      "note": {
+        "ko": "도착하자마자 쓸 수 있게",
+        "en": "Ready to use on arrival",
+        "zh": "落地即可使用",
+        "ja": "到着してすぐ使えるように",
+        "es": "Lista al llegar",
+        "fr": "Prêt dès l'arrivée"
+      }
+    },
+    {
+      "id": "adapter",
+      "phase": "before",
+      "title": {
+        "ko": "멀티 어댑터 챙기기",
+        "en": "Pack a travel adapter",
+        "zh": "带上万能转换插头",
+        "ja": "変換プラグを持つ",
+        "es": "Lleva un adaptador de enchufe",
+        "fr": "Prendre un adaptateur"
+      },
+      "note": {
+        "ko": "콘센트 모양 확인",
+        "en": "Check the plug type",
+        "zh": "确认插座类型",
+        "ja": "コンセントの形を確認",
+        "es": "Comprueba el tipo de enchufe",
+        "fr": "Vérifier le type de prise"
+      }
+    },
+    {
+      "id": "pack-liquid",
+      "phase": "airport",
+      "title": {
+        "ko": "액체류 기준 확인",
+        "en": "Check the liquids rule",
+        "zh": "确认液体规定",
+        "ja": "液体物の基準を確認",
+        "es": "Revisa la norma de líquidos",
+        "fr": "Vérifier la règle des liquides"
+      },
+      "note": {
+        "ko": "기내 반입 화면에서 확인",
+        "en": "See the carry-on screen",
+        "zh": "在随身行李页面查看",
+        "ja": "機内持ち込み画面で確認",
+        "es": "Consulta la pantalla de equipaje de mano",
+        "fr": "Voir l'écran bagage cabine"
+      },
+      "carryOnRef": "liquid"
+    },
+    {
+      "id": "pack-battery",
+      "phase": "airport",
+      "title": {
+        "ko": "보조배터리는 기내로",
+        "en": "Power bank in your cabin bag",
+        "zh": "充电宝随身携带",
+        "ja": "モバイルバッテリーは機内へ",
+        "es": "Batería externa en cabina",
+        "fr": "Batterie externe en cabine"
+      },
+      "note": {
+        "ko": "용량 기준 확인",
+        "en": "Check the capacity limit",
+        "zh": "确认容量限制",
+        "ja": "容量の基準を確認",
+        "es": "Revisa el límite de capacidad",
+        "fr": "Vérifier la capacité autorisée"
+      },
+      "carryOnRef": "power-bank"
+    },
+    {
+      "id": "pack-lighter",
+      "phase": "airport",
+      "title": {
+        "ko": "라이터 규정 확인",
+        "en": "Check the lighter rule",
+        "zh": "确认打火机规定",
+        "ja": "ライターの規定を確認",
+        "es": "Revisa la norma del encendedor",
+        "fr": "Vérifier la règle du briquet"
+      },
+      "note": {
+        "ko": "기내 반입 화면에서 확인",
+        "en": "See the carry-on screen",
+        "zh": "在随身行李页面查看",
+        "ja": "機内持ち込み画面で確認",
+        "es": "Consulta la pantalla de equipaje de mano",
+        "fr": "Voir l'écran bagage cabine"
+      },
+      "carryOnRef": "lighter"
+    },
+    {
+      "id": "dutyfree-pickup",
+      "phase": "airport",
+      "title": {
+        "ko": "면세품 인도장 확인",
+        "en": "Find the duty-free pickup",
+        "zh": "确认免税品提货处",
+        "ja": "免税品引渡場を確認",
+        "es": "Localiza la recogida de duty free",
+        "fr": "Repérer le retrait duty free"
+      },
+      "note": {
+        "ko": "탑승동 위치 체크",
+        "en": "Check which concourse",
+        "zh": "确认登机楼位置",
+        "ja": "搭乗棟の位置を確認",
+        "es": "Comprueba la zona de embarque",
+        "fr": "Vérifier la zone d'embarquement"
+      }
+    },
+    {
+      "id": "emergency",
+      "phase": "local",
+      "title": {
+        "ko": "긴급 연락처 저장",
+        "en": "Save emergency numbers",
+        "zh": "保存紧急联系电话",
+        "ja": "緊急連絡先を保存",
+        "es": "Guarda los números de emergencia",
+        "fr": "Enregistrer les numéros d'urgence"
+      },
+      "note": {
+        "ko": "영사콜센터, 현지 경찰",
+        "en": "Consular call center, local police",
+        "zh": "领事呼叫中心、当地警察",
+        "ja": "領事コールセンター、現地警察",
+        "es": "Centro consular, policía local",
+        "fr": "Centre consulaire, police locale"
+      }
+    },
+    {
+      "id": "medicine",
+      "phase": "local",
+      "title": {
+        "ko": "상비약 챙기기",
+        "en": "Pack basic medicine",
+        "zh": "带上常备药",
+        "ja": "常備薬を持つ",
+        "es": "Lleva un botiquín básico",
+        "fr": "Prendre des médicaments de base"
+      },
+      "note": {
+        "ko": "해열제, 소화제, 밴드",
+        "en": "Fever reducer, digestive aid, bandages",
+        "zh": "退烧药、消化药、创可贴",
+        "ja": "解熱剤、胃腸薬、絆創膏",
+        "es": "Antitérmico, digestivo, tiritas",
+        "fr": "Antipyrétique, digestif, pansements"
+      }
+    }
+  ],
+  "airports": [
+    {
+      "id": "ICN",
+      "name": {
+        "ko": "인천국제공항",
+        "en": "Incheon International Airport",
+        "zh": "仁川国际机场",
+        "ja": "仁川国際空港",
+        "es": "Aeropuerto Internacional de Incheon",
+        "fr": "Aéroport international d'Incheon"
+      },
+      "terminals": [
+        {
+          "id": "T1",
+          "name": {
+            "ko": "제1여객터미널",
+            "en": "Terminal 1",
+            "zh": "第一航站楼",
+            "ja": "第1旅客ターミナル",
+            "es": "Terminal 1",
+            "fr": "Terminal 1"
+          },
+          "dutyFree": []
+        },
+        {
+          "id": "T2",
+          "name": {
+            "ko": "제2여객터미널",
+            "en": "Terminal 2",
+            "zh": "第二航站楼",
+            "ja": "第2旅客ターミナル",
+            "es": "Terminal 2",
+            "fr": "Terminal 2"
+          },
+          "dutyFree": []
+        }
+      ]
+    }
+  ]
+}
