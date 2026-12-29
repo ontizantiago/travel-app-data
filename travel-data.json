@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.29-2",
+  "dataVersion": "2026.12.29-3",
   "updatedAt": "2026-12-29",
   "sources": [
     {
@@ -490,6 +490,70 @@
         "en": "Overseas Safe Travel: Egypt"
       },
       "url": "https://www.0404.go.kr/ntnSafetyInfo/178/detail"
+    },
+    {
+      "id": "kdca-15175204",
+      "org": {
+        "ko": "질병관리청",
+        "en": "Korea Disease Control and Prevention Agency",
+        "zh": "疾病管理厅",
+        "ja": "疾病管理庁",
+        "es": "Agencia de Control y Prevención de Enfermedades de Corea",
+        "fr": "Agence coréenne de contrôle et de prévention des maladies"
+      },
+      "title": {
+        "ko": "국립검역소 여행지별 질병정보 (공공데이터포털, 2026.10.22)",
+        "en": "National Quarantine Station disease info by destination (data.go.kr, 2026-10-22)"
+      },
+      "url": "https://www.data.go.kr/data/15175204/fileData.do"
+    },
+    {
+      "id": "molit-guide",
+      "org": {
+        "ko": "국토교통부",
+        "en": "Ministry of Land, Infrastructure and Transport",
+        "zh": "国土交通部",
+        "ja": "国土交通部",
+        "es": "Ministerio de Territorio, Infraestructura y Transporte",
+        "fr": "Ministère du Territoire, des Infrastructures et des Transports"
+      },
+      "title": {
+        "ko": "항공기 반입금지 물품 안내",
+        "en": "Guide to items banned on aircraft"
+      },
+      "url": "https://www.molit.go.kr/doc/apdg/guide1.jsp"
+    },
+    {
+      "id": "icn-facility",
+      "org": {
+        "ko": "인천국제공항공사",
+        "en": "Incheon International Airport Corporation",
+        "zh": "仁川国际机场公社",
+        "ja": "仁川国際空港公社",
+        "es": "Corporación del Aeropuerto Internacional de Incheon",
+        "fr": "Société de l'aéroport international d'Incheon"
+      },
+      "title": {
+        "ko": "인천공항 면세점 쇼핑, 면세품 인도장",
+        "en": "Incheon Airport duty-free shopping and pickup counters"
+      },
+      "url": "https://www.airport.kr/ap_ko/1003/subview.do"
+    },
+    {
+      "id": "iana-tz",
+      "org": {
+        "ko": "IANA (인터넷 할당 번호 관리기관)",
+        "en": "IANA",
+        "zh": "IANA",
+        "ja": "IANA",
+        "es": "IANA",
+        "fr": "IANA"
+      },
+      "title": {
+        "ko": "세계 표준 시간대 데이터베이스 (tzdb 2026f)",
+        "en": "Time Zone Database (tzdb 2026f)"
+      },
+      "url": "https://www.iana.org/time-zones"
     }
   ],
   "home": {
@@ -542,11 +606,53 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "쯔쯔가무시증",
+            "en": "Scrub typhus",
+            "zh": "恙虫病",
+            "ja": "ツツガムシ病",
+            "es": "Tifus de los matorrales",
+            "fr": "Typhus des broussailles"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-JP"
+          "mofa-JP",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -555,7 +661,7 @@
           "ambulance": "119",
           "fire": "119"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": 0,
         "timeNote": null
       }
     },
@@ -589,11 +695,113 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "동물인플루엔자 인체감염증(AI)",
+            "en": "Avian influenza in humans (AI)",
+            "zh": "人感染动物流感(AI)",
+            "ja": "鳥インフルエンザ（ヒト感染）",
+            "es": "Gripe aviar en humanos (AI)",
+            "fr": "Grippe aviaire humaine (AI)"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "리슈만편모충증",
+            "en": "Leishmaniasis",
+            "zh": "利什曼病",
+            "ja": "リーシュマニア症",
+            "es": "Leishmaniasis",
+            "fr": "Leishmaniose"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-5",
+          "severity": "caution",
+          "title": {
+            "ko": "주혈흡충증",
+            "en": "Schistosomiasis",
+            "zh": "血吸虫病",
+            "ja": "住血吸虫症",
+            "es": "Esquistosomiasis",
+            "fr": "Schistosomiase"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-CN"
+          "mofa-CN",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -602,7 +810,7 @@
           "ambulance": "120",
           "fire": "119"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -1,
         "timeNote": null
       }
     },
@@ -636,11 +844,33 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-TW"
+          "mofa-TW",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -649,7 +879,7 @@
           "ambulance": "119",
           "fire": "119"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -1,
         "timeNote": null
       }
     },
@@ -703,14 +933,15 @@
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-HK"
+          "mofa-HK",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
         "emergency": {
           "all": "999"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -1,
         "timeNote": null
       }
     },
@@ -749,11 +980,73 @@
         }
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-VN"
+          "mofa-VN",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -831,11 +1124,93 @@
           }
         }
       ],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-TH"
+          "mofa-TH",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -879,11 +1254,93 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "콜레라",
+            "en": "Cholera",
+            "zh": "霍乱",
+            "ja": "コレラ",
+            "es": "Cólera",
+            "fr": "Choléra"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-PH"
+          "mofa-PH",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -942,11 +1399,53 @@
           }
         }
       ],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-SG"
+          "mofa-SG",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -989,11 +1488,73 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-MY"
+          "mofa-MY",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1036,11 +1597,93 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-ID"
+          "mofa-ID",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1050,8 +1693,12 @@
         },
         "timeDiffHours": -2,
         "timeNote": {
-          "ko": "자카르타 기준. 발리 -1시간, 파푸아 시차 없음",
-          "en": "Jakarta. Bali -1 h, Papua same as Korea"
+          "ko": "자카르타 기준, 지역마다 달라요",
+          "en": "Based on Jakarta; varies by region",
+          "zh": "以雅加达为准，各地区不同",
+          "ja": "ジャカルタ基準、地域で異なります",
+          "es": "Hora de Yakarta; varía según la región",
+          "fr": "Heure de Jakarta ; varie selon la région"
         }
       }
     },
@@ -1085,11 +1732,73 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "동물인플루엔자 인체감염증(AI)",
+            "en": "Avian influenza in humans (AI)",
+            "zh": "人感染动物流感(AI)",
+            "ja": "鳥インフルエンザ（ヒト感染）",
+            "es": "Gripe aviar en humanos (AI)",
+            "fr": "Grippe aviaire humaine (AI)"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-KH"
+          "mofa-KH",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1097,7 +1806,7 @@
           "police": "117",
           "fire": "118"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -2,
         "timeNote": null
       }
     },
@@ -1131,11 +1840,73 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "폴리오",
+            "en": "Polio",
+            "zh": "脊髓灰质炎",
+            "ja": "ポリオ",
+            "es": "Poliomielitis",
+            "fr": "Poliomyélite"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-LA"
+          "mofa-LA",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1176,11 +1947,53 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "페스트",
+            "en": "Plague",
+            "zh": "鼠疫",
+            "ja": "ペスト",
+            "es": "Peste",
+            "fr": "Peste"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-MN"
+          "mofa-MN",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1189,7 +2002,7 @@
           "ambulance": "103",
           "fire": "101"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -1,
         "timeNote": null
       }
     },
@@ -1241,11 +2054,153 @@
           }
         }
       ],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "콜레라",
+            "en": "Cholera",
+            "zh": "霍乱",
+            "ja": "コレラ",
+            "es": "Cólera",
+            "fr": "Choléra"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-5",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-6",
+          "severity": "caution",
+          "title": {
+            "ko": "동물인플루엔자 인체감염증(AI)",
+            "en": "Avian influenza in humans (AI)",
+            "zh": "人感染动物流感(AI)",
+            "ja": "鳥インフルエンザ（ヒト感染）",
+            "es": "Gripe aviar en humanos (AI)",
+            "fr": "Grippe aviaire humaine (AI)"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-7",
+          "severity": "caution",
+          "title": {
+            "ko": "니파바이러스감염증",
+            "en": "Nipah virus infection",
+            "zh": "尼帕病毒感染",
+            "ja": "ニパウイルス感染症",
+            "es": "Infección por virus Nipah",
+            "fr": "Infection à virus Nipah"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-IN"
+          "mofa-IN",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1254,7 +2209,7 @@
           "fire": "101",
           "ambulance": "102"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -3.5,
         "timeNote": null
       }
     },
@@ -1290,12 +2245,14 @@
       "banned": [],
       "health": [],
       "basics": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
+        "status": "verified",
+        "sourceIds": [
+          "iana-tz"
+        ],
+        "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
         "emergency": {},
-        "timeDiffHours": null,
+        "timeDiffHours": 1,
         "timeNote": null
       }
     },
@@ -1334,11 +2291,33 @@
         }
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-AU"
+          "mofa-AU",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1347,8 +2326,12 @@
         },
         "timeDiffHours": 1,
         "timeNote": {
-          "ko": "캔버라, 시드니 기준. 서머타임(10월 마지막 일요일부터 3월 마지막 일요일) 때 +2시간",
-          "en": "Canberra and Sydney. +2 h during daylight saving (late Oct to late Mar)"
+          "ko": "서머타임 기간에는 +2시간. 캔버라 기준, 지역마다 달라요",
+          "en": "+2h during daylight saving time. Based on Canberra; varies by region",
+          "zh": "夏令时期间+2小时，以堪培拉为准，各地区不同",
+          "ja": "サマータイム期間は+2時間、キャンベラ基準、地域で異なります",
+          "es": "+2 h en horario de verano. Hora de Canberra; varía según la región",
+          "fr": "+2 h à l'heure d'été. Heure de Canberra ; varie selon la région"
         }
       }
     },
@@ -1386,7 +2369,8 @@
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-NZ"
+          "mofa-NZ",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1395,8 +2379,12 @@
         },
         "timeDiffHours": 3,
         "timeNote": {
-          "ko": "서머타임 때 +4시간",
-          "en": "+4 h during daylight saving"
+          "ko": "서머타임 기간에는 +4시간",
+          "en": "+4h during daylight saving time",
+          "zh": "夏令时期间+4小时",
+          "ja": "サマータイム期間は+4時間",
+          "es": "+4 h en horario de verano",
+          "fr": "+4 h à l'heure d'été"
         }
       }
     },
@@ -1435,11 +2423,73 @@
         }
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-FR"
+          "mofa-FR",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1450,8 +2500,12 @@
         },
         "timeDiffHours": -8,
         "timeNote": {
-          "ko": "서머타임(3월 마지막 일요일부터 10월 마지막 토요일) 때 -7시간",
-          "en": "-7 h during daylight saving (late Mar to late Oct)"
+          "ko": "서머타임 기간에는 -7시간",
+          "en": "-7h during daylight saving time",
+          "zh": "夏令时期间-7小时",
+          "ja": "サマータイム期間は-7時間",
+          "es": "-7 h en horario de verano",
+          "fr": "-7 h à l'heure d'été"
         }
       }
     },
@@ -1485,11 +2539,73 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-IT"
+          "mofa-IT",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1497,8 +2613,15 @@
           "police": "113",
           "ambulance": "118"
         },
-        "timeDiffHours": null,
-        "timeNote": null
+        "timeDiffHours": -8,
+        "timeNote": {
+          "ko": "서머타임 기간에는 -7시간",
+          "en": "-7h during daylight saving time",
+          "zh": "夏令时期间-7小时",
+          "ja": "サマータイム期間は-7時間",
+          "es": "-7 h en horario de verano",
+          "fr": "-7 h à l'heure d'été"
+        }
       }
     },
     {
@@ -1554,11 +2677,33 @@
           }
         }
       ],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "크리미안콩고출혈열",
+            "en": "Crimean-Congo hemorrhagic fever",
+            "zh": "克里米亚刚果出血热",
+            "ja": "クリミアコンゴ出血熱",
+            "es": "Fiebre hemorrágica de Crimea-Congo",
+            "fr": "Fièvre hémorragique de Crimée-Congo"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-ES"
+          "mofa-ES",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1567,8 +2712,12 @@
         },
         "timeDiffHours": -8,
         "timeNote": {
-          "ko": "서머타임(3월 말부터 10월) 때 -7시간",
-          "en": "-7 h during daylight saving (late Mar to Oct)"
+          "ko": "서머타임 기간에는 -7시간",
+          "en": "-7h during daylight saving time",
+          "zh": "夏令时期间-7小时",
+          "ja": "サマータイム期間は-7時間",
+          "es": "-7 h en horario de verano",
+          "fr": "-7 h à l'heure d'été"
         }
       }
     },
@@ -1604,11 +2753,33 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-GB"
+          "mofa-GB",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1617,8 +2788,12 @@
         },
         "timeDiffHours": -9,
         "timeNote": {
-          "ko": "서머타임 때 -8시간",
-          "en": "-8 h during daylight saving"
+          "ko": "서머타임 기간에는 -8시간",
+          "en": "-8h during daylight saving time",
+          "zh": "夏令时期间-8小时",
+          "ja": "サマータイム期間は-8時間",
+          "es": "-8 h en horario de verano",
+          "fr": "-8 h à l'heure d'été"
         }
       }
     },
@@ -1652,11 +2827,33 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-DE"
+          "mofa-DE",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1665,8 +2862,15 @@
           "ambulance": "112",
           "fire": "112"
         },
-        "timeDiffHours": null,
-        "timeNote": null
+        "timeDiffHours": -8,
+        "timeNote": {
+          "ko": "서머타임 기간에는 -7시간",
+          "en": "-7h during daylight saving time",
+          "zh": "夏令时期间-7小时",
+          "ja": "サマータイム期間は-7時間",
+          "es": "-7 h en horario de verano",
+          "fr": "-7 h à l'heure d'été"
+        }
       }
     },
     {
@@ -1703,7 +2907,8 @@
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-CH"
+          "mofa-CH",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1712,8 +2917,15 @@
           "fire": "118",
           "ambulance": "144"
         },
-        "timeDiffHours": null,
-        "timeNote": null
+        "timeDiffHours": -8,
+        "timeNote": {
+          "ko": "서머타임 기간에는 -7시간",
+          "en": "-7h during daylight saving time",
+          "zh": "夏令时期间-7小时",
+          "ja": "サマータイム期間は-7時間",
+          "es": "-7 h en horario de verano",
+          "fr": "-7 h à l'heure d'été"
+        }
       }
     },
     {
@@ -1748,11 +2960,173 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "페스트",
+            "en": "Plague",
+            "zh": "鼠疫",
+            "ja": "ペスト",
+            "es": "Peste",
+            "fr": "Peste"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "동물인플루엔자 인체감염증(AI)",
+            "en": "Avian influenza in humans (AI)",
+            "zh": "人感染动物流感(AI)",
+            "ja": "鳥インフルエンザ（ヒト感染）",
+            "es": "Gripe aviar en humanos (AI)",
+            "fr": "Grippe aviaire humaine (AI)"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-5",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-6",
+          "severity": "caution",
+          "title": {
+            "ko": "웨스트나일바이러스",
+            "en": "West Nile virus",
+            "zh": "西尼罗病毒",
+            "ja": "ウエストナイルウイルス",
+            "es": "Virus del Nilo Occidental",
+            "fr": "Virus du Nil occidental"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-7",
+          "severity": "caution",
+          "title": {
+            "ko": "리슈만편모충증",
+            "en": "Leishmaniasis",
+            "zh": "利什曼病",
+            "ja": "リーシュマニア症",
+            "es": "Leishmaniasis",
+            "fr": "Leishmaniose"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-8",
+          "severity": "caution",
+          "title": {
+            "ko": "샤가스병",
+            "en": "Chagas disease",
+            "zh": "恰加斯病",
+            "ja": "シャーガス病",
+            "es": "Enfermedad de Chagas",
+            "fr": "Maladie de Chagas"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-US"
+          "mofa-US",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1761,8 +3135,12 @@
         },
         "timeDiffHours": -14,
         "timeNote": {
-          "ko": "워싱턴 D.C. 기준. 서머타임 때 -13시간. 지역마다 다름",
-          "en": "Washington, D.C. -13 h during daylight saving. Varies by region"
+          "ko": "서머타임 기간에는 -13시간. 워싱턴 D.C. 기준, 지역마다 달라요",
+          "en": "-13h during daylight saving time. Based on Washington, D.C.; varies by region",
+          "zh": "夏令时期间-13小时，以华盛顿为准，各地区不同",
+          "ja": "サマータイム期間は-13時間、ワシントンD.C.基準、地域で異なります",
+          "es": "-13 h en horario de verano. Hora de Washington D. C.; varía según la región",
+          "fr": "-13 h à l'heure d'été. Heure de Washington ; varie selon la région"
         }
       }
     },
@@ -1796,19 +3174,48 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-CA"
+          "mofa-CA",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
         "emergency": {
           "all": "911"
         },
-        "timeDiffHours": null,
-        "timeNote": null
+        "timeDiffHours": -14,
+        "timeNote": {
+          "ko": "서머타임 기간에는 -13시간. 오타와 기준, 지역마다 달라요",
+          "en": "-13h during daylight saving time. Based on Ottawa; varies by region",
+          "zh": "夏令时期间-13小时，以渥太华为准，各地区不同",
+          "ja": "サマータイム期間は-13時間、オタワ基準、地域で異なります",
+          "es": "-13 h en horario de verano. Hora de Ottawa; varía según la región",
+          "fr": "-13 h à l'heure d'été. Heure de Ottawa ; varie selon la région"
+        }
       }
     },
     {
@@ -1859,19 +3266,128 @@
           }
         }
       ],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "동물인플루엔자 인체감염증(AI)",
+            "en": "Avian influenza in humans (AI)",
+            "zh": "人感染动物流感(AI)",
+            "ja": "鳥インフルエンザ（ヒト感染）",
+            "es": "Gripe aviar en humanos (AI)",
+            "fr": "Grippe aviaire humaine (AI)"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-5",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-MX"
+          "mofa-MX",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
         "emergency": {
           "all": "911"
         },
-        "timeDiffHours": null,
-        "timeNote": null
+        "timeDiffHours": -15,
+        "timeNote": {
+          "ko": "멕시코시티 기준, 지역마다 달라요",
+          "en": "Based on Mexico City; varies by region",
+          "zh": "以墨西哥城为准，各地区不同",
+          "ja": "メキシコシティ基準、地域で異なります",
+          "es": "Hora de Ciudad de México; varía según la región",
+          "fr": "Heure de Mexico ; varie selon la région"
+        }
       }
     },
     {
@@ -1904,11 +3420,93 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "지카바이러스감염증",
+            "en": "Zika virus infection",
+            "zh": "寨卡病毒感染",
+            "ja": "ジカウイルス感染症",
+            "es": "Infección por virus del Zika",
+            "fr": "Infection à virus Zika"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "치쿤구니야열",
+            "en": "Chikungunya",
+            "zh": "基孔肯雅热",
+            "ja": "チクングニア熱",
+            "es": "Chikungunya",
+            "fr": "Chikungunya"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-3",
+          "severity": "caution",
+          "title": {
+            "ko": "황열",
+            "en": "Yellow fever",
+            "zh": "黄热病",
+            "ja": "黄熱",
+            "es": "Fiebre amarilla",
+            "fr": "Fièvre jaune"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-4",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-BR"
+          "mofa-BR",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1916,8 +3514,15 @@
           "police": "190",
           "ambulance": "192"
         },
-        "timeDiffHours": null,
-        "timeNote": null
+        "timeDiffHours": -12,
+        "timeNote": {
+          "ko": "브라질리아 기준, 지역마다 달라요",
+          "en": "Based on Brasília; varies by region",
+          "zh": "以巴西利亚为准，各地区不同",
+          "ja": "ブラジリア基準、地域で異なります",
+          "es": "Hora de Brasilia; varía según la región",
+          "fr": "Heure de Brasilia ; varie selon la région"
+        }
       }
     },
     {
@@ -1950,11 +3555,53 @@
         "note": null
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "중동호흡기증후군(MERS)",
+            "en": "Middle East respiratory syndrome (MERS)",
+            "zh": "中东呼吸综合征(MERS)",
+            "ja": "中東呼吸器症候群（MERS）",
+            "es": "Síndrome respiratorio de Oriente Medio (MERS)",
+            "fr": "Syndrome respiratoire du Moyen-Orient (MERS)"
+          },
+          "note": {
+            "ko": ""
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-2",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-AE"
+          "mofa-AE",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -1962,7 +3609,7 @@
           "police": "999",
           "ambulance": "998"
         },
-        "timeDiffHours": null,
+        "timeDiffHours": -5,
         "timeNote": null
       }
     },
@@ -2001,11 +3648,33 @@
         }
       },
       "banned": [],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "홍역",
+            "en": "Measles",
+            "zh": "麻疹",
+            "ja": "麻しん",
+            "es": "Sarampión",
+            "fr": "Rougeole"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-TR"
+          "mofa-TR",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -2013,10 +3682,7 @@
           "all": "112"
         },
         "timeDiffHours": -6,
-        "timeNote": {
-          "ko": "서머타임 없음",
-          "en": "No daylight saving"
-        }
+        "timeNote": null
       }
     },
     {
@@ -2067,11 +3733,33 @@
           }
         }
       ],
-      "health": [],
+      "health": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "kdca-15175204"
+          ],
+          "checkedAt": "2026-12-29",
+          "id": "kdca-1",
+          "severity": "caution",
+          "title": {
+            "ko": "뎅기열",
+            "en": "Dengue fever",
+            "zh": "登革热",
+            "ja": "デング熱",
+            "es": "Dengue",
+            "fr": "Dengue"
+          },
+          "note": {
+            "ko": ""
+          }
+        }
+      ],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "mofa-EG"
+          "mofa-EG",
+          "iana-tz"
         ],
         "checkedAt": "2026-12-29",
         "flightHoursFromICN": null,
@@ -2083,7 +3771,11 @@
         "timeDiffHours": -7,
         "timeNote": {
           "ko": "서머타임 기간에는 -6시간",
-          "en": "-6 h during daylight saving"
+          "en": "-6h during daylight saving time",
+          "zh": "夏令时期间-6小时",
+          "ja": "サマータイム期間は-6時間",
+          "es": "-6 h en horario de verano",
+          "fr": "-6 h à l'heure d'été"
         }
       }
     }
@@ -2155,9 +3847,11 @@
         "checked": "forbidden"
       },
       {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
+        "status": "verified",
+        "sourceIds": [
+          "molit-guide"
+        ],
+        "checkedAt": "2026-12-29",
         "id": "lighter",
         "icon": "lighter",
         "title": {
@@ -2169,7 +3863,12 @@
           "fr": "Briquet"
         },
         "note": {
-          "ko": ""
+          "ko": "휴대용 라이터와 소형 안전성냥은 각 1개만 기내에 가져갈 수 있어요. 위탁 수하물에는 넣을 수 없어요",
+          "en": "One small lighter and one small box of safety matches may be carried in the cabin. Not allowed in checked bags",
+          "zh": "便携式打火机和小型安全火柴各限1个可带入客舱，不可托运",
+          "ja": "携帯用ライターと小型安全マッチは各1個まで機内持込可、預け入れ不可",
+          "es": "Se permite llevar en cabina un encendedor y una caja pequeña de cerillas de seguridad. No en equipaje facturado",
+          "fr": "Un briquet et une petite boîte d'allumettes de sûreté autorisés en cabine. Interdits en soute"
         },
         "keywords": {
           "ko": "성냥",
@@ -2179,8 +3878,8 @@
           "es": "cerillas",
           "fr": "allumettes"
         },
-        "cabin": null,
-        "checked": null
+        "cabin": "conditional",
+        "checked": "forbidden"
       },
       {
         "status": "verified",
@@ -2640,7 +4339,108 @@
             "es": "Terminal 1",
             "fr": "Terminal 1"
           },
-          "dutyFree": []
+          "dutyFree": [
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t1-shop",
+              "kind": "shop",
+              "name": {
+                "ko": "면세점",
+                "en": "Duty-free shops",
+                "zh": "免税店",
+                "ja": "免税店",
+                "es": "Tiendas libres de impuestos",
+                "fr": "Boutiques hors taxes"
+              },
+              "location": {
+                "ko": "3층 면세지역 (출국 심사 후)",
+                "en": "3F duty-free area (after passport control)",
+                "zh": "3层免税区（出境审查后）",
+                "ja": "3階免税エリア（出国審査後）",
+                "es": "Zona libre de impuestos, 3.ª planta (tras el control de pasaportes)",
+                "fr": "Zone hors taxes, 3e étage (après le contrôle des passeports)"
+              }
+            },
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t1-pickup",
+              "kind": "pickup",
+              "name": {
+                "ko": "면세품 인도장",
+                "en": "Duty-free pickup counter",
+                "zh": "免税品提货处",
+                "ja": "免税品引渡場",
+                "es": "Mostrador de recogida",
+                "fr": "Comptoir de retrait"
+              },
+              "location": {
+                "ko": "4층 면세지역 43번 게이트 부근. 24시간",
+                "en": "4F duty-free area, near Gate 43. Open 24 hours",
+                "zh": "4层免税区43号登机口附近，24小时",
+                "ja": "4階免税エリア 43番ゲート付近、24時間",
+                "es": "Zona libre de impuestos, 4.ª planta, cerca de la puerta 43, Abierto 24 horas",
+                "fr": "Zone hors taxes, 4e étage, près de la porte 43, Ouvert 24h/24"
+              }
+            },
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t1-concourse-shop",
+              "kind": "shop",
+              "name": {
+                "ko": "탑승동 면세점",
+                "en": "Concourse duty-free shops",
+                "zh": "登机廊免税店",
+                "ja": "搭乗棟 免税店",
+                "es": "Tiendas del edificio de embarque",
+                "fr": "Boutiques de l'aérogare satellite"
+              },
+              "location": {
+                "ko": "탑승동 3층 면세지역",
+                "en": "Concourse 3F duty-free area",
+                "zh": "登机廊3层免税区",
+                "ja": "搭乗棟3階免税エリア",
+                "es": "Edificio de embarque, 3.ª planta",
+                "fr": "Aérogare satellite, 3e étage"
+              }
+            },
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t1-concourse-pickup",
+              "kind": "pickup",
+              "name": {
+                "ko": "탑승동 면세품 인도장",
+                "en": "Concourse pickup counter",
+                "zh": "登机廊免税品提货处",
+                "ja": "搭乗棟 免税品引渡場",
+                "es": "Recogida del edificio de embarque",
+                "fr": "Retrait de l'aérogare satellite"
+              },
+              "location": {
+                "ko": "탑승동 4층 면세지역 119번 게이트 부근. 24시간",
+                "en": "Concourse 4F, near Gate 119. Open 24 hours",
+                "zh": "登机廊4层119号登机口附近，24小时",
+                "ja": "搭乗棟4階 119番ゲート付近、24時間",
+                "es": "Edificio de embarque, 4.ª planta, cerca de la puerta 119, Abierto 24 horas",
+                "fr": "Aérogare satellite, 4e étage, près de la porte 119, Ouvert 24h/24"
+              }
+            }
+          ]
         },
         {
           "id": "T2",
@@ -2652,7 +4452,83 @@
             "es": "Terminal 2",
             "fr": "Terminal 2"
           },
-          "dutyFree": []
+          "dutyFree": [
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t2-shop",
+              "kind": "shop",
+              "name": {
+                "ko": "면세점",
+                "en": "Duty-free shops",
+                "zh": "免税店",
+                "ja": "免税店",
+                "es": "Tiendas libres de impuestos",
+                "fr": "Boutiques hors taxes"
+              },
+              "location": {
+                "ko": "3층 면세지역 (출국 심사 후)",
+                "en": "3F duty-free area (after passport control)",
+                "zh": "3层免税区（出境审查后）",
+                "ja": "3階免税エリア（出国審査後）",
+                "es": "Zona libre de impuestos, 3.ª planta (tras el control de pasaportes)",
+                "fr": "Zone hors taxes, 3e étage (après le contrôle des passeports)"
+              }
+            },
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t2-pickup-east",
+              "kind": "pickup",
+              "name": {
+                "ko": "면세품 인도장 (동)",
+                "en": "Pickup counter (East)",
+                "zh": "免税品提货处（东）",
+                "ja": "免税品引渡場（東）",
+                "es": "Recogida (Este)",
+                "fr": "Retrait (Est)"
+              },
+              "location": {
+                "ko": "3층 267~273번 게이트 부근, 한국전통문화센터 앞. 24시간",
+                "en": "3F near Gates 267 to 273, in front of the Korean Traditional Culture Center. Open 24 hours",
+                "zh": "3层267~273号登机口附近，韩国传统文化中心前，24小时",
+                "ja": "3階 267~273番ゲート付近、韓国伝統文化センター前、24時間",
+                "es": "3.ª planta, puertas 267 a 273, frente al Centro de Cultura Tradicional Coreana, Abierto 24 horas",
+                "fr": "3e étage, portes 267 à 273, devant le Centre de culture traditionnelle coréenne, Ouvert 24h/24"
+              }
+            },
+            {
+              "status": "verified",
+              "sourceIds": [
+                "icn-facility"
+              ],
+              "checkedAt": "2026-12-29",
+              "id": "t2-pickup-west",
+              "kind": "pickup",
+              "name": {
+                "ko": "면세품 인도장 (서)",
+                "en": "Pickup counter (West)",
+                "zh": "免税品提货处（西）",
+                "ja": "免税品引渡場（西）",
+                "es": "Recogida (Oeste)",
+                "fr": "Retrait (Ouest)"
+              },
+              "location": {
+                "ko": "3층 227~230번 게이트 부근, 한국전통문화센터 앞. 24시간",
+                "en": "3F near Gates 227 to 230, in front of the Korean Traditional Culture Center. Open 24 hours",
+                "zh": "3层227~230号登机口附近，韩国传统文化中心前，24小时",
+                "ja": "3階 227~230番ゲート付近、韓国伝統文化センター前、24時間",
+                "es": "3.ª planta, puertas 227 a 230, frente al Centro de Cultura Tradicional Coreana, Abierto 24 horas",
+                "fr": "3e étage, portes 227 à 230, devant le Centre de culture traditionnelle coréenne, Ouvert 24h/24"
+              }
+            }
+          ]
         }
       ]
     }
