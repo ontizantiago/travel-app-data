@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.29-3",
-  "updatedAt": "2026-12-29",
+  "dataVersion": "2026.12.30-4",
+  "updatedAt": "2026-12-30",
   "sources": [
     {
       "id": "molit",
@@ -554,6 +554,154 @@
         "en": "Time Zone Database (tzdb 2026f)"
       },
       "url": "https://www.iana.org/time-zones"
+    },
+    {
+      "id": "worldstandards",
+      "org": {
+        "ko": "WorldStandards(세계 전기 규격)",
+        "en": "WorldStandards (world electrical standards)",
+        "zh": "WorldStandards（世界电气标准）",
+        "ja": "WorldStandards（世界の電気規格）",
+        "es": "WorldStandards (normas eléctricas mundiales)",
+        "fr": "WorldStandards (normes électriques mondiales)"
+      },
+      "title": {
+        "ko": "나라별 플러그, 콘센트, 전압 (2026.12.25 갱신)",
+        "en": "Plug, socket & voltage by country (updated 2026-12-25)"
+      },
+      "url": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/"
+    },
+    {
+      "id": "jnto",
+      "org": {
+        "ko": "일본정부관광국(JNTO)",
+        "en": "Japan National Tourism Organization"
+      },
+      "title": {
+        "ko": "플러그와 전기",
+        "en": "Plug and electricity"
+      },
+      "url": "https://www.japan.travel/ko/plan/plug-and-electricity/"
+    },
+    {
+      "id": "visitbritain",
+      "org": {
+        "ko": "영국관광청(VisitBritain)",
+        "en": "VisitBritain"
+      },
+      "title": {
+        "ko": "여행 유용 정보",
+        "en": "Useful information"
+      },
+      "url": "https://www.visitbritain.com/en/plan-your-trip/useful-information"
+    },
+    {
+      "id": "taipei-travel",
+      "org": {
+        "ko": "타이베이시 정부 관광국",
+        "en": "Taipei City Government, Department of Information and Tourism"
+      },
+      "title": {
+        "ko": "전기와 통신",
+        "en": "Electricity and communication"
+      },
+      "url": "https://www.travel.taipei/en/information/electricitycommunication"
+    },
+    {
+      "id": "au-smartraveller",
+      "org": {
+        "ko": "호주 외교통상부(Smartraveller)",
+        "en": "Australian Government, Smartraveller"
+      },
+      "title": {
+        "ko": "호주 검역과 국경 통제 (2026.8.18 갱신)",
+        "en": "Australia's biosecurity and border controls"
+      },
+      "url": "https://www.smartraveller.gov.au/travel-essentials/australias-biosecurity-and-border-controls"
+    },
+    {
+      "id": "gb-govuk",
+      "org": {
+        "ko": "영국 정부(GOV.UK)",
+        "en": "UK Government (GOV.UK)"
+      },
+      "title": {
+        "ko": "영국에 음식 가져오기: 고기, 유제품",
+        "en": "Bringing food into Great Britain: meat, dairy"
+      },
+      "url": "https://www.gov.uk/bringing-food-into-great-britain/meat-dairy-fish-animal-products"
+    },
+    {
+      "id": "ca-cbsa",
+      "org": {
+        "ko": "캐나다 국경관리청(CBSA)",
+        "en": "Canada Border Services Agency"
+      },
+      "title": {
+        "ko": "음식, 식물, 동물 신고 안내 (2023.1.26)",
+        "en": "Be aware and declare"
+      },
+      "url": "https://www.cbsa-asfc.gc.ca/services/fpa-apa/regs-eng.html"
+    },
+    {
+      "id": "fr-douane",
+      "org": {
+        "ko": "프랑스 관세청",
+        "en": "French Customs (DGDDI)"
+      },
+      "title": {
+        "ko": "수하물 속 고기와 유제품 금지 안내",
+        "en": "Meat and dairy in luggage: why it is banned"
+      },
+      "url": "https://www.douane.gouv.fr/actualites/viande-et-produits-laitiers-dans-les-bagages-pourquoi-cest-interdit"
+    },
+    {
+      "id": "vn-consulate",
+      "org": {
+        "ko": "주호치민 대한민국 총영사관",
+        "en": "Consulate General of Korea in Ho Chi Minh City"
+      },
+      "title": {
+        "ko": "베트남 여행자 통관 정보 (2026.6.15 기준)",
+        "en": "Vietnam traveller customs guide (as of 2026-06-15)"
+      },
+      "url": "https://www.mofa.go.kr/vn-ko/brd/m_27022/view.do?seq=1339310"
+    },
+    {
+      "id": "my-ica",
+      "org": {
+        "ko": "싱가포르 이민관문청(ICA)",
+        "en": "Singapore Immigration & Checkpoints Authority"
+      },
+      "title": {
+        "ko": "말레이시아 반입 금지 물품 목록 (2026.5.22 갱신)",
+        "en": "Lists of prohibited items in Malaysia (2026-05-22)"
+      },
+      "url": "https://www.ica.gov.sg/docs/default-source/ica/forms/lists-of-prohibited-items-in-malaysia.pdf"
+    },
+    {
+      "id": "br-agenciagov",
+      "org": {
+        "ko": "브라질 정부 뉴스(Agência Gov)",
+        "en": "Agência Gov (Government of Brazil)"
+      },
+      "title": {
+        "ko": "여행자 수하물 농축산물 새 규정 (2026.1.8)",
+        "en": "New rules for agricultural products in luggage (2026-01-08)"
+      },
+      "url": "https://agenciagov.ebc.com.br/noticias/202601/brasil-tem-novas-regras-para-entrada-de-produtos-agropecuarios-na-bagagem-de-viajantes"
+    },
+    {
+      "id": "visitguam",
+      "org": {
+        "ko": "괌 정부관광청(GVB)",
+        "en": "Guam Visitors Bureau"
+      },
+      "title": {
+        "ko": "여행 필수 정보",
+        "en": "Traveler essentials"
+      },
+      "url": "https://www.visitguam.com/planning/traveler-essentials/"
     }
   ],
   "home": {
@@ -596,16 +744,60 @@
         "fr": "Tokyo"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
-        "note": null
+        "status": "verified",
+        "sourceIds": [
+          "jnto",
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B"
+        ],
+        "voltage": 100,
+        "frequency": "50/60",
+        "koreanPlug": "adapter",
+        "note": {
+          "ko": "동부(도쿄 등) 50Hz, 서부(오사카, 교토, 나고야 등) 60Hz",
+          "en": "East (Tokyo) 50 Hz, west (Osaka, Kyoto, Nagoya) 60 Hz"
+        }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-JP"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "courier",
+          "severity": "caution",
+          "title": {
+            "ko": "부탁받은 짐 운반",
+            "en": "Carrying bags for others"
+          },
+          "note": {
+            "ko": "마약 운반에 이용되는 사례가 있어요. 남이 맡긴 가방이나 선물은 들고 가지 마세요",
+            "en": "People have been used to smuggle drugs. Never carry bags or gifts for others"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-JP"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "100만 엔 이상 가지고 들어가거나 나올 때는 세관에 신고해야 해요",
+            "en": "Declare JPY 1 million or more when entering or leaving"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -685,16 +877,56 @@
         "fr": "Pékin"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "I"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-CN"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "bio-goods",
+          "severity": "caution",
+          "title": {
+            "ko": "동식물, 생물 물품",
+            "en": "Animals, plants, biological items"
+          },
+          "note": {
+            "ko": "동물, 식물, 미생물, 인체조직, 혈액제품은 세관 신고 대상이에요",
+            "en": "Animals, plants, microbes, human tissue and blood products must be declared"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-CN"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "출국할 때 2만 위안(같은 금액의 외화)을 넘게 가지고 나가면 세관 신고가 필요해요",
+            "en": "Declare when leaving with more than CNY 20,000 (or equivalent)"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -834,16 +1066,43 @@
         "fr": "Taipei"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
-        "note": null
+        "status": "verified",
+        "sourceIds": [
+          "taipei-travel",
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B"
+        ],
+        "voltage": 110,
+        "frequency": 60,
+        "koreanPlug": "adapter",
+        "note": {
+          "ko": "건물에 220V 콘센트가 따로 있는 경우도 있어요",
+          "en": "Many buildings also have 220 V sockets"
+        }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-TW"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "대만달러 10만, 위안화 2만, 외화 미화 1만 달러 상당 이상이면 세관에 신고해야 해요. 신고하지 않으면 넘는 금액은 몰수돼요",
+            "en": "Declare over TWD 100,000, CNY 20,000 or USD 10,000 equivalent. Excess undeclared cash is confiscated"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -898,17 +1157,16 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-HK"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 220,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "G"
+        ],
+        "voltage": 230,
         "frequency": 50,
-        "koreanPlug": null,
-        "note": {
-          "ko": "핀 세 개짜리 플러그 (각진 모양, 둥근 모양)",
-          "en": "Three-pin plugs (square or round)"
-        }
+        "koreanPlug": "adapter",
+        "note": null
       },
       "banned": [
         {
@@ -967,19 +1225,89 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-VN"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 220,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "voltage": 230,
         "frequency": 50,
         "koreanPlug": "mostly",
-        "note": {
-          "ko": "대개 한국 제품을 그대로 쓸 수 있는 콘센트가 많아요. 주파수가 달라(한국 60Hz) 민감한 제품은 주의",
-          "en": "Most sockets take Korean plugs. Frequency differs from Korea (60 Hz)"
-        }
+        "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "vn-consulate"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "e-cigarette",
+          "severity": "danger",
+          "title": {
+            "ko": "전자담배, 가열담배",
+            "en": "E-cigarettes, heated tobacco"
+          },
+          "note": {
+            "ko": "2025년부터 수입, 보관, 운반, 사용이 모두 금지됐어요",
+            "en": "Import, possession, transport and use banned since 2025"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "vn-consulate"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "weapons-fireworks",
+          "severity": "danger",
+          "title": {
+            "ko": "무기, 폭죽, 풍등",
+            "en": "Weapons, fireworks, sky lanterns"
+          },
+          "note": {
+            "ko": "무기, 화약, 폭죽, 풍등, 유해 화학물은 반입할 수 없어요",
+            "en": "Weapons, explosives, fireworks, sky lanterns and toxic chemicals are banned"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "vn-consulate"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "gold",
+          "severity": "caution",
+          "title": {
+            "ko": "금 장신구 300g 이상",
+            "en": "Gold jewellery 300 g or more"
+          },
+          "note": {
+            "ko": "착용하거나 가지고 있으면 세관에 신고해야 해요",
+            "en": "Must be declared to customs"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "vn-consulate"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "미화 5,000달러 넘는 외화나 1,500만 동이 넘으면 종이 세관신고서에 적어서 신고해야 해요",
+            "en": "Declare over USD 5,000 or VND 15 million on the paper customs form"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -1079,13 +1407,20 @@
         "fr": "Bangkok"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B",
+          "C",
+          "O"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "mostly",
         "note": null
       },
       "banned": [
@@ -1244,16 +1579,57 @@
         "fr": "Manille"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "voltage": 230,
+        "frequency": 60,
+        "koreanPlug": "mostly",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-PH"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "counterfeit",
+          "severity": "caution",
+          "title": {
+            "ko": "명품 모조품",
+            "en": "Counterfeit goods"
+          },
+          "note": {
+            "ko": "판매 목적의 모조품, 가품은 압수되거나 몰수될 수 있어요",
+            "en": "Counterfeits brought in for sale may be seized"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-PH"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "5만 페소 또는 미화 1만 달러를 넘으면 필리핀 중앙은행에 신고해야 해요",
+            "en": "Declare over PHP 50,000 or USD 10,000 to the central bank"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -1371,13 +1747,17 @@
         "fr": "Singapour"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "G"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "adapter",
         "note": null
       },
       "banned": [
@@ -1478,16 +1858,58 @@
         "fr": "Kuala Lumpur"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
-        "note": null
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "G"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "adapter",
+        "note": {
+          "ko": "공식 230V, 실제로는 240V인 경우가 많아요",
+          "en": "Officially 230 V, often 240 V in practice"
+        }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "my-ica"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "drugs",
+          "severity": "danger",
+          "title": {
+            "ko": "마약류",
+            "en": "Dangerous drugs"
+          },
+          "note": {
+            "ko": "절대 반입 금지 품목이에요",
+            "en": "Absolutely prohibited"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "my-ica"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "other-banned",
+          "severity": "caution",
+          "title": {
+            "ko": "음란물, 꿀이 든 벌집, 주사기 모양 펜",
+            "en": "Obscene materials, honeycomb, syringe-like pens"
+          },
+          "note": {
+            "ko": "말레이시아 절대 반입 금지 목록에 있어요",
+            "en": "On Malaysia’s list of absolutely prohibited imports"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -1587,16 +2009,37 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-ID"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 220,
-        "frequency": null,
-        "koreanPlug": null,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "yes",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-ID"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "broadcast",
+          "severity": "caution",
+          "title": {
+            "ko": "고가 방송 장비",
+            "en": "Professional broadcast equipment"
+          },
+          "note": {
+            "ko": "일반 카메라, 노트북은 괜찮지만 방송 장비는 미리 반입 허가를 받아야 해요",
+            "en": "Cameras and laptops are fine; broadcast equipment needs a permit in advance"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -1722,16 +2165,45 @@
         "fr": "Phnom Penh"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
-        "note": null
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B",
+          "C",
+          "F",
+          "G"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "mostly",
+        "note": {
+          "ko": "여러 모양을 꽂을 수 있는 만능 콘센트가 많아요",
+          "en": "Most sockets are universal"
+        }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-KH"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "medicine-equipment",
+          "severity": "caution",
+          "title": {
+            "ko": "의약품, 방송 장비",
+            "en": "Medicines, broadcast equipment"
+          },
+          "note": {
+            "ko": "통관이 엄격해서 의료봉사나 취재 목적이면 미리 허가를 받아야 해요",
+            "en": "Strict customs; get permits in advance for medical volunteering or filming"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -1830,16 +2302,40 @@
         "fr": "Vientiane"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B",
+          "C"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "mostly",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-LA"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "1.5억 낍(미화 약 6,700달러) 이상 외화는 미리 신고해야 해요",
+            "en": "Declare foreign currency worth LAK 150 million (about USD 6,700) or more"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -1937,16 +2433,42 @@
         "fr": "Oulan-Bator"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
-        "note": null
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "yes",
+        "note": {
+          "ko": "여러 모양을 꽂을 수 있는 만능 콘센트가 많아요",
+          "en": "Most sockets are universal"
+        }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-MN"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "declare-goods",
+          "severity": "caution",
+          "title": {
+            "ko": "세관 신고 대상",
+            "en": "Items to declare"
+          },
+          "note": {
+            "ko": "1,500만 투그릭 넘는 현금(같은 금액의 외화), 총기와 탄약, 마약과 향정신성 물질, 관세가 붙는 물품",
+            "en": "Cash over MNT 15 million (or equivalent), firearms and ammunition, narcotics, dutiable goods"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -2026,13 +2548,18 @@
         "fr": "New Delhi"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "D",
+          "M"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "adapter",
         "note": null
       },
       "banned": [
@@ -2233,25 +2760,69 @@
         "fr": "Hagåtña"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "visitguam",
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B"
+        ],
+        "voltage": 120,
+        "frequency": 60,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "visitguam"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "edf",
+          "severity": "info",
+          "title": {
+            "ko": "전자 세관신고서(EDF)",
+            "en": "Electronic Declaration Form (EDF)"
+          },
+          "note": {
+            "ko": "도착하는 모든 승객이 작성해야 해요. 출발 72시간 전부터 쓸 수 있어요",
+            "en": "Required for every arriving passenger; can be filled in up to 72 hours before your flight"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-US"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "us-cannabis",
+          "severity": "danger",
+          "title": {
+            "ko": "대마 제품",
+            "en": "Cannabis products"
+          },
+          "note": {
+            "ko": "일부 주에서 합법이어도 한국 법으로는 구입과 흡연이 안 돼요 (대마 쿠키, 전자담배 카트리지 포함). 괌은 미국령이라 미국 기준을 따랐어요. 괌 세관(CQA)이 따로 있어 다를 수 있어요",
+            "en": "Even where legal in some states, buying or using it is illegal under Korean law (including edibles and vape cartridges). Guam is a US territory, so US guidance is used; Guam has its own customs (CQA), so rules may differ"
+          }
+        }
+      ],
       "health": [],
       "basics": {
         "status": "verified",
         "sourceIds": [
-          "iana-tz"
+          "iana-tz",
+          "mofa-US"
         ],
-        "checkedAt": "2026-12-29",
+        "checkedAt": "2026-12-30",
         "flightHoursFromICN": null,
-        "emergency": {},
+        "emergency": {
+          "all": "911"
+        },
         "timeDiffHours": 1,
         "timeNote": null
       }
@@ -2278,19 +2849,90 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-AU"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 240,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "I"
+        ],
+        "voltage": 230,
         "frequency": 50,
-        "koreanPlug": null,
+        "koreanPlug": "adapter",
         "note": {
-          "ko": "플러그 모양이 독특해요 (삼각형 모양)",
-          "en": "Distinctive plug shape (angled pins)"
+          "ko": "공식 230V, 실제로는 240V인 경우가 많아요",
+          "en": "Officially 230 V, often 240 V in practice"
         }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "au-smartraveller"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "food-plants-animals",
+          "severity": "danger",
+          "title": {
+            "ko": "음식, 식물, 동물성 제품",
+            "en": "Food, plants, animal products"
+          },
+          "note": {
+            "ko": "가져오지 않는 게 원칙이에요. 가져왔다면 입국 때 사실대로 신고하세요. 어기면 벌금, 비자 취소, 형사처벌까지 받을 수 있어요",
+            "en": "Do not bring them. If you do, declare them truthfully. Breaches can mean fines, visa cancellation or prosecution"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "au-smartraveller"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "medicine",
+          "severity": "caution",
+          "title": {
+            "ko": "의약품 신고",
+            "en": "Declare medicines"
+          },
+          "note": {
+            "ko": "처방약, 한약 같은 생약, 비타민까지 모든 의약품을 신고해야 해요",
+            "en": "All medicines must be declared, including herbal remedies and vitamins"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "au-smartraveller"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "wildlife",
+          "severity": "caution",
+          "title": {
+            "ko": "야생동식물 제품",
+            "en": "Wildlife products"
+          },
+          "note": {
+            "ko": "산호, 상아, 가죽, 씨앗, 말린 꽃 등은 신고해야 하고 일부는 허가가 필요해요",
+            "en": "Coral, ivory, leather, seeds, dried flowers must be declared; some need a permit"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "au-smartraveller"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "1만 호주달러 이상이면 AUSTRAC 누리집에서 미리 신고해야 해요",
+            "en": "Declare AUD 10,000 or more on the AUSTRAC website before you travel"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -2355,16 +2997,38 @@
         "fr": "Wellington"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "I"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-NZ"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "strict-customs",
+          "severity": "caution",
+          "title": {
+            "ko": "엄격한 세관 검사",
+            "en": "Strict customs checks"
+          },
+          "note": {
+            "ko": "반입 금지 품목을 갖고 있거나 세관 신고서를 사실과 다르게 쓰면 입국에 문제가 생길 수 있어요",
+            "en": "Carrying banned items or a false declaration can cause entry problems"
+          }
+        }
+      ],
       "health": [],
       "basics": {
         "status": "verified",
@@ -2410,19 +3074,37 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-FR"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 220,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "E"
+        ],
+        "voltage": 230,
         "frequency": 50,
-        "koreanPlug": null,
-        "note": {
-          "ko": "220~240V",
-          "en": "220 to 240 V"
-        }
+        "koreanPlug": "mostly",
+        "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "fr-douane"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "meat-dairy",
+          "severity": "danger",
+          "title": {
+            "ko": "고기, 유제품",
+            "en": "Meat and dairy"
+          },
+          "note": {
+            "ko": "EU 밖에서 수하물로 가져오는 고기와 유제품은 원칙적으로 금지예요 (아주 드문 예외만 허용)",
+            "en": "Meat and dairy in luggage from outside the EU are banned, with very rare exceptions"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -2529,16 +3211,40 @@
         "fr": "Rome"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F",
+          "L"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "mostly",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-IT"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "1만 유로 이상 가지고 들어가거나 나올 때는 세관에 신고해야 해요",
+            "en": "Declare EUR 10,000 or more when entering or leaving"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -2646,17 +3352,17 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-ES"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F"
+        ],
         "voltage": 230,
         "frequency": 50,
-        "koreanPlug": null,
-        "note": {
-          "ko": "220~240V 사용 가능",
-          "en": "220 to 240 V devices work"
-        }
+        "koreanPlug": "yes",
+        "note": null
       },
       "banned": [
         {
@@ -2743,16 +3449,37 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-GB"
+          "visitbritain",
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 240,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "G"
+        ],
+        "voltage": 230,
         "frequency": 50,
-        "koreanPlug": null,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "gb-govuk"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "meat-dairy",
+          "severity": "danger",
+          "title": {
+            "ko": "고기, 우유와 유제품",
+            "en": "Meat, milk and dairy"
+          },
+          "note": {
+            "ko": "한국 등 EU 밖에서 올 때는 고기와 고기 가공품, 우유와 유제품을 가져올 수 없어요. 분유, 이유식, 의료용 특수식은 1인 2kg까지 가능해요",
+            "en": "From outside the EU you cannot bring meat, meat products, milk or dairy. Infant milk, infant food and medical food up to 2 kg per person"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -2817,16 +3544,39 @@
         "fr": "Berlin"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "yes",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-DE"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cash",
+          "severity": "info",
+          "title": {
+            "ko": "현금 신고",
+            "en": "Cash declaration"
+          },
+          "note": {
+            "ko": "1만 유로 이상이면 세관에 직접 신고해야 해요 (빨간 통로 이용)",
+            "en": "Declare EUR 10,000 or more (use the red channel)"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -2893,16 +3643,39 @@
         "fr": "Berne"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "J"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "mostly",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-CH"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "weapons",
+          "severity": "danger",
+          "title": {
+            "ko": "너클, 쌍절곤 같은 무기류",
+            "en": "Weapons such as knuckles, nunchaku"
+          },
+          "note": {
+            "ko": "위탁 수하물로도 가지고 들어가거나 나올 수 없어요",
+            "en": "Not allowed in or out, even in checked bags"
+          }
+        }
+      ],
       "health": [],
       "basics": {
         "status": "verified",
@@ -2950,16 +3723,37 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-US"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 110,
-        "frequency": null,
-        "koreanPlug": null,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B"
+        ],
+        "voltage": 120,
+        "frequency": 60,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-US"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "cannabis",
+          "severity": "danger",
+          "title": {
+            "ko": "대마 제품",
+            "en": "Cannabis products"
+          },
+          "note": {
+            "ko": "일부 주에서 합법이어도 한국 법으로는 구입과 흡연이 안 돼요 (대마 쿠키, 전자담배 카트리지 포함)",
+            "en": "Even where legal in some states, buying or using it is illegal under Korean law (including edibles and vape cartridges)"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -3164,16 +3958,39 @@
         "fr": "Ottawa"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B"
+        ],
+        "voltage": 120,
+        "frequency": 60,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "ca-cbsa"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "declare-food",
+          "severity": "caution",
+          "title": {
+            "ko": "음식, 동식물 제품 신고",
+            "en": "Declare food, plant and animal products"
+          },
+          "note": {
+            "ko": "고기, 우유, 치즈, 달걀, 과일, 채소, 씨앗, 나무 제품 등은 모두 신고해야 해요. 신고하지 않으면 최대 1,300 캐나다달러 벌금이에요",
+            "en": "Meat, milk, cheese, eggs, fruit, vegetables, seeds, wood products must all be declared. Penalty up to CAD 1,300"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -3238,13 +4055,18 @@
         "fr": "Mexico"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "A",
+          "B"
+        ],
+        "voltage": 127,
+        "frequency": 60,
+        "koreanPlug": "adapter",
         "note": null
       },
       "banned": [
@@ -3410,16 +4232,42 @@
         "fr": "Brasilia"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
-        "note": null
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "N"
+        ],
+        "voltage": "127/220",
+        "frequency": 60,
+        "koreanPlug": "mostly",
+        "note": {
+          "ko": "지역에 따라 127V와 220V가 섞여 있어요. 숙소에서 확인하세요",
+          "en": "127 V or 220 V depending on region; check at your hotel"
+        }
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "br-agenciagov"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "agri-products",
+          "severity": "caution",
+          "title": {
+            "ko": "동식물, 식품, 음료",
+            "en": "Animals, plants, food, drinks"
+          },
+          "note": {
+            "ko": "농축산물 검사 대상이에요. 금지 품목을 가져왔다면 전자 신고(e-DBV)를 하고 \"신고 물품(Bens a Declarar)\" 통로로 가세요. 공항 폐기함에 스스로 버려도 돼요",
+            "en": "Subject to agricultural inspection. Declare prohibited items via e-DBV and use the \"Bens a Declarar\" channel, or discard them in the bins"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -3545,16 +4393,38 @@
         "fr": "Abou Dabi"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "G"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "adapter",
         "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-AE"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "declare-goods",
+          "severity": "caution",
+          "title": {
+            "ko": "현금, 화장품, 음식물, 동식물",
+            "en": "Cash, cosmetics, food, plants and animals"
+          },
+          "note": {
+            "ko": "6만 디르함 이상 현금이나 화장품, 음식물, 동식물은 세관에 미리 신고하세요. 신고하지 않으면 압류, 벌금, 폐기될 수 있어요",
+            "en": "Declare cash of AED 60,000 or more, cosmetics, food, plants and animals. Undeclared items may be seized, fined or destroyed"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -3635,19 +4505,54 @@
       "power": {
         "status": "verified",
         "sourceIds": [
-          "mofa-TR"
+          "worldstandards"
         ],
-        "checkedAt": "2026-12-29",
-        "plugTypes": [],
-        "voltage": 220,
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F"
+        ],
+        "voltage": 230,
         "frequency": 50,
-        "koreanPlug": null,
-        "note": {
-          "ko": "전압 변동이 심한 편이라 정밀 전자제품은 주의",
-          "en": "Voltage fluctuates, take care with sensitive electronics"
-        }
+        "koreanPlug": "yes",
+        "note": null
       },
-      "banned": [],
+      "banned": [
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-TR"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "drugs-weapons",
+          "severity": "danger",
+          "title": {
+            "ko": "마약, 무기, 음란물",
+            "en": "Drugs, weapons, pornography"
+          },
+          "note": {
+            "ko": "반입 금지예요. 문화재는 가지고 나올 수 없어요",
+            "en": "Banned from entry. Cultural artifacts cannot be taken out"
+          }
+        },
+        {
+          "status": "verified",
+          "sourceIds": [
+            "mofa-TR"
+          ],
+          "checkedAt": "2026-12-30",
+          "id": "tobacco-limit",
+          "severity": "caution",
+          "title": {
+            "ko": "담배 반입 한도",
+            "en": "Tobacco allowance"
+          },
+          "note": {
+            "ko": "궐련 600개비, 엽궐련 50개, 연초 250g을 넘으면 세관에 신고해야 해요",
+            "en": "Declare if over 600 cigarettes, 50 cigars or 250 g of tobacco"
+          }
+        }
+      ],
       "health": [
         {
           "status": "verified",
@@ -3705,13 +4610,18 @@
         "fr": "Le Caire"
       },
       "power": {
-        "status": "draft",
-        "sourceIds": [],
-        "checkedAt": null,
-        "plugTypes": [],
-        "voltage": null,
-        "frequency": null,
-        "koreanPlug": null,
+        "status": "verified",
+        "sourceIds": [
+          "worldstandards"
+        ],
+        "checkedAt": "2026-12-30",
+        "plugTypes": [
+          "C",
+          "F"
+        ],
+        "voltage": 230,
+        "frequency": 50,
+        "koreanPlug": "yes",
         "note": null
       },
       "banned": [
